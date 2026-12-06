@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سَنَع Sana3 | فحص الخدمات الحكومية الرقمية بعين المتعامل</title>
+<meta name="description" content="سَنَع وكيل ذكي يفحص الخدمات الرقمية كما يستخدمها المتعامل، بالعربية والإنجليزية، ويقدّم تقريراً بالملاحظات المؤكدة مع دليل كل ملاحظة.">
+<meta property="og:title" content="سَنَع Sana3">
+<meta property="og:description" content="نفحص خدماتكم الرقمية بعين المتعامل.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#041a2e">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-13%200%20240%20240%22%3E%3Cpath%20fill%3D%22%2300BA78%22%20fill-rule%3D%22evenodd%22%20d%3D%22M12%20109%20C5%2078%2027%2049%2064%2032%20C103%2014%20139%201%20171%201%20L186%201%20C205%201%20213%2014%20206%2031%20L193%2059%20C189%2072%20178%2077%20164%2077%20C101%2077%2051%2086%2012%20109%20Z%20M129%2040%20Q124%2035%20129%2030%20Q134%2025%20139%2030%20L148%2039%20L170%2017%20Q175%2012%20180%2017%20Q185%2022%20180%2027%20L153%2054%20Q148%2059%20143%2054%20Z%22/%3E%3Cpath%20fill%3D%22%23082B49%22%20fill-rule%3D%22evenodd%22%20d%3D%22M16%20115%20C30%20102%2049%2097%2066%2094%20L161%20116%20C196%20125%20209%20150%20195%20176%20L183%20192%20C185%20176%20161%20168%20132%20162%20L42%20140%20C22%20135%2010%20125%2016%20115%20Z%20M0%20238%20C12%20219%2022%20198%2043%20191%20L135%20163%20C158%20169%20183%20177%20182%20188%20C182%20201%2074%20228%200%20238%20Z%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one committed light look in brand navy and green. Floating glass nav; centred hero over a wide three-pane run console
+   (steps · page · guard and finding); principle strip; bento of six dimensions; interactive permission ladder;
+   Light page, navy ink; the console and the test-bed card are the two dark objects. A lit report sheet; test-bed numbers; closing call. */
+:root {
+  color-scheme: light;
+  --bg: #f6f8fb; --bg-2: #edf2f6; --navy: #082B49; --panel: #ffffff; --panel-2: #ffffff; --line: rgb(8 43 73 / .09); --line-2: rgb(8 43 73 / .17);
+  --ink: #0a2238; --muted: #56687b; --faint: #8796a6;
+  --green: #00BA78; --green-hi: #00774d; --green-dim: rgb(0 186 120 / .12); --glow: rgb(0 186 120 / .4);
+  --amber: #b45309; --amber-dim: rgb(224 138 30 / .13); --red: #b42318; --red-dim: rgb(180 35 24 / .09);
+  --paper: #ffffff; --paper-ink: #0c2136; --paper-muted: #5a6c7f; --paper-line: #dde5ec;
+  --f: "Tajawal", "Inter", system-ui, sans-serif; --d: "Tajawal", "Inter", system-ui, sans-serif; --lat: "Inter", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  --r: 22px; --shadow: 0 1px 2px rgb(8 43 73 / .05), 0 24px 48px -28px rgb(8 43 73 / .22);
+}
+/* dark objects that sit on the light page */
+.hero, .console, .bed, .dk {
+  --panel: #0a2640; --line: rgb(148 190 228 / .14); --line-2: rgb(148 190 228 / .26); --ink: #f2f7fb; --muted: #9fb3c7; --faint: #6c849b;
+  --green-hi: #35e0a3; --green-dim: rgb(0 186 120 / .14); --amber: #ffb454; --amber-dim: rgb(255 180 84 / .14); --red: #ff8073; --red-dim: rgb(255 128 115 / .14); color: var(--ink)
+}
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--f); font-weight: 400; font-size: 17px; line-height: 1.85; margin: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility }
+html[lang="en"] body { line-height: 1.6 }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg) }
+.in { max-width: 1180px; margin-inline: auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)) }
+h1, h2, h3, p, ol, ul, figure { margin: 0 } ol, ul { padding: 0; list-style: none }
+h1, h2, h3 { text-wrap: balance; font-family: var(--d) } .btn, .badge b, .rung b, .gets b, .princ b { font-family: var(--d) } p { text-wrap: pretty }
+a { color: inherit; text-decoration: none } button { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--green-hi); outline-offset: 3px; border-radius: 6px }
+.num { font-family: var(--lat); font-variant-numeric: tabular-nums }
+
+/* nav */
+.nav { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); z-index: 15; margin-top: 12px }
+.nav .pill { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 10px; padding-inline-start: 18px; border-radius: 99px; border: 1px solid var(--line-2);
+  background: rgb(255 255 255 / .94); backdrop-filter: blur(18px) saturate(1.4); -webkit-backdrop-filter: blur(18px) saturate(1.4); box-shadow: 0 1px 0 #fff inset, 0 14px 40px -22px rgb(8 43 73 / .35) }
+.lockup { display: inline-flex; align-items: center; gap: 10px; direction: ltr; color: var(--navy) }
+.sheet .band .lockup { color: #fff }
+.lockup svg { height: 32px; width: auto; display: block }
+.lockup .rule { width: 1.5px; align-self: stretch; margin-block: 4px; background: currentColor; border-radius: 2px }
+.lockup .wm { display: grid; gap: 3px; line-height: 1 }
+.lockup .ar { font-family: "Tajawal", sans-serif; font-weight: 700; font-size: 1rem; line-height: 1.5; direction: rtl; text-align: left; margin-top: -4px }
+.lockup .en { font-family: var(--lat); font-weight: 700; font-size: .76rem; letter-spacing: .01em }
+.lockup .en i { font-style: normal; color: var(--green) }
+.links { display: flex; gap: 2px }
+.links a { font-size: .86rem; color: var(--muted); padding: 5px 14px; border-radius: 99px; white-space: nowrap; transition: color .2s, background .2s }
+.links a:hover { color: var(--ink); background: rgb(8 43 73 / .06) }
+.tools { display: flex; gap: 8px; align-items: center }
+.lang { font-size: .8rem; font-weight: 700; border: 0; background: transparent; color: var(--muted); padding: 6px 12px; border-radius: 99px; cursor: pointer }
+.lang:hover { color: var(--ink) }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; font-size: .95rem; border: 0; border-radius: 99px; padding: 11px 26px; cursor: pointer; position: relative;
+  background: linear-gradient(180deg, #1ed79a, var(--green)); color: #03263a; box-shadow: 0 1px 0 rgb(255 255 255 / .35) inset, 0 10px 30px -10px var(--glow); transition: transform .18s, box-shadow .18s }
+.btn:hover { transform: translateY(-1px); box-shadow: 0 1px 0 rgb(255 255 255 / .35) inset, 0 16px 40px -10px var(--glow) }
+.btn.ghost { background: #fff; color: var(--ink); box-shadow: 0 0 0 1px var(--line-2) inset, 0 8px 20px -14px rgb(8 43 73 / .3) }
+.btn.ghost:hover { background: #fff }
+.btn.sm { padding: 7px 18px; font-size: .84rem }
+.btn .arr { transition: transform .2s } .btn:hover .arr { transform: translateX(3px) } [dir="rtl"] .btn .arr { scale: -1 1 } [dir="rtl"] .btn:hover .arr { transform: translateX(3px) }
+
+/* hero */
+.hero { position: relative; margin-top: calc(-64px - env(safe-area-inset-top, 0px)); padding-top: calc(64px + env(safe-area-inset-top, 0px)); overflow: hidden; isolation: isolate }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background: radial-gradient(1000px 600px at 50% -10%, #0f4a7a 0%, transparent 65%), radial-gradient(620px 440px at 12% 30%, rgb(0 186 120 / .16), transparent 70%), linear-gradient(180deg, #041a2e 0%, #072741 62%, #0a3050 100%) }
+.hero { color: var(--ink) }  
+.hero .btn.ghost { background: rgb(255 255 255 / .06); color: #fff; box-shadow: 0 0 0 1px var(--line-2) inset }
+.hero .path .wm { color: #fff; opacity: .04 }
+  background: radial-gradient(900px 520px at 50% -10%, #ffffff 0%, transparent 70%), radial-gradient(620px 420px at 86% 20%, rgb(0 186 120 / .16), transparent 70%), radial-gradient(620px 440px at 10% 30%, rgb(18 100 170 / .13), transparent 70%), linear-gradient(180deg, #eef4f9, var(--bg) 70%) }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .25;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 64px 64px;
+  mask-image: radial-gradient(900px 560px at 50% 0%, #000 0%, transparent 78%); -webkit-mask-image: radial-gradient(900px 560px at 50% 0%, #000 0%, transparent 78%) }
+.hero .head { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); gap: 40px; align-items: center; padding-block: 44px 60px }
+.hero .copy { display: grid; justify-items: start; gap: 0 }
+.hl { color: #4be3ac; white-space: nowrap }
+.hl svg { display: none }
+.assure { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 30px; font-size: .9rem; color: #a9bdd0 }
+.assure span { display: inline-flex; align-items: center; gap: 8px }
+.assure span::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #35e0a3 }
+/* hero scene: the run as four stacked planes (Arabic page, English page, guard, report) with a scan plane rising through them */
+.scene { position: relative; width: 100%; max-width: 520px; aspect-ratio: 1 / 1.04; margin-inline: auto; direction: ltr; perspective: 1800px; --gap: 96px }
+.scene::before { content: ""; position: absolute; inset: 22% 6% 4%; border-radius: 50%; background: radial-gradient(closest-side, rgb(0 186 120 / .38), rgb(40 130 220 / .18) 55%, transparent); filter: blur(40px) }
+.stack3d { position: absolute; left: 50%; top: 74%; width: 58%; aspect-ratio: 1.25; margin-left: -29%; margin-top: -23%; transform-style: preserve-3d; transform: rotateX(calc(58deg + var(--ty, 0deg))) rotateZ(calc(-40deg + var(--tx, 0deg))); transition: transform .5s cubic-bezier(.2,.7,.2,1) }
+.ly { position: absolute; inset: 0; border-radius: 14px; transform: translateZ(calc(var(--z) * var(--gap) * var(--open, 1))); transition: transform 1.3s cubic-bezier(.2,.8,.2,1); transform-style: preserve-3d;
+  box-shadow: 0 0 0 1px rgb(255 255 255 / .16), 0 30px 40px -10px rgb(0 0 0 / .5); overflow: hidden }
+.l1, .l2 { background: linear-gradient(180deg, #ffffff, #e9f1f7) } .l2 { opacity: .96 }
+.pgm { position: absolute; inset: 0; padding: 9% 9%; display: grid; gap: 7%; align-content: start; color: #0c2136 }
+.pgm b { height: 10px; width: 56%; border-radius: 5px; background: #082B49 } .pgm i { height: 6px; border-radius: 3px; background: #cfdbe5 } .pgm i.s { width: 70% }
+.pgm .fee { margin-top: 4%; border: 2px solid #00BA78; background: #e7f8f1; border-radius: 10px; padding: 5% 8%; display: flex; justify-content: space-between; align-items: center; font-size: .72rem; color: #5a6c7f; box-shadow: 0 0 22px rgb(0 186 120 / .6) }
+.pgm .fee strong { font-family: var(--lat); font-size: 1.5rem; font-weight: 800; color: #00774d; line-height: 1 }
+.pgm .fee.w { border-color: #f0a03a; background: #fff3df; box-shadow: 0 0 22px rgb(240 160 58 / .7) } .pgm .fee.w strong { color: #b45309 }
+.l3 { background: linear-gradient(135deg, rgb(13 60 100 / .78), rgb(6 30 52 / .78)); backdrop-filter: blur(2px);
+  background-image: linear-gradient(rgb(148 190 228 / .16) 1px, transparent 1px), linear-gradient(90deg, rgb(148 190 228 / .16) 1px, transparent 1px), linear-gradient(135deg, rgb(13 60 100 / .8), rgb(6 30 52 / .8)); background-size: 22px 22px, 22px 22px, auto }
+.grd { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 9%; padding: 12% } .grd span { border-radius: 10px; border: 2px solid #35e0a3; background: rgb(0 186 120 / .16); box-shadow: 0 0 18px rgb(0 186 120 / .45); position: relative }
+.grd span::after { content: "✓"; position: absolute; inset: 0; display: grid; place-items: center; color: #7df0c6; font-weight: 700; font-size: 1.2rem }
+.grd span.no { border-color: #ff8073; background: rgb(255 128 115 / .18); box-shadow: 0 0 20px rgb(255 128 115 / .6) } .grd span.no::after { content: "✕"; color: #ffb0a8 }
+.l4 { background: #fff } .rp { position: absolute; inset: 0; display: grid; grid-template-rows: 30% 1fr }
+.rp .bn { background: #082B49; border-bottom: 3px solid #00BA78; display: flex; align-items: center; padding-inline: 9%; color: #fff } .rp .bn svg { height: 62%; width: auto }
+.rp .rb { padding: 8% 9%; display: grid; gap: 9%; align-content: start; position: relative } .rp .rb i { height: 7px; border-radius: 4px; background: #cfdbe5 } .rp .rb i.s { width: 55% }
+.rp .rb em { position: absolute; right: 9%; bottom: 14%; width: 26%; aspect-ratio: 1; border-radius: 50%; background: #00BA78; box-shadow: 0 0 0 6px rgb(0 186 120 / .2), 0 0 30px rgb(0 186 120 / .8) }
+.rp .rb em::after { content: ""; position: absolute; left: 30%; top: 30%; width: 42%; height: 22%; border: solid #fff; border-width: 0 0 4px 4px; rotate: -45deg }
+.beam { position: absolute; inset: -8%; border-radius: 18px; border: 2px solid rgb(53 224 163 / .9); background: linear-gradient(135deg, rgb(53 224 163 / .22), rgb(53 224 163 / .04)); box-shadow: 0 0 40px rgb(53 224 163 / .7), inset 0 0 40px rgb(53 224 163 / .25); transform: translateZ(calc(var(--gap) * 1.5)); opacity: .0; pointer-events: none }
+.lb { position: absolute; top: calc(74% - var(--z) * var(--gap) * .84 - 8%); display: grid; text-align: start; line-height: 1.45; padding: 8px 14px; border-radius: 12px; white-space: nowrap;
+  background: linear-gradient(160deg, rgb(255 255 255 / .16), rgb(255 255 255 / .05)); border: 1px solid rgb(255 255 255 / .2); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 18px 36px -18px #000; direction: inherit }
+[dir="rtl"] .lb { direction: rtl }
+.lb.Rt { right: 0 } .lb.L { left: 0 }
+.lb::before { content: ""; position: absolute; top: 50%; width: 34px; height: 1px; background: linear-gradient(90deg, rgb(255 255 255 / .5), transparent) } .lb.Rt::before { right: 100%; transform: scaleX(-1) } .lb.L::before { left: 100% }
+.lb em { font-style: normal; font-size: .7rem; color: #a9bdd0 } .lb strong { font-size: .92rem; font-weight: 600; color: #fff; font-variant-numeric: tabular-nums }
+.lb.a { border-color: rgb(255 180 84 / .55) } .lb.a strong { color: #ffc77d } .lb.r { border-color: rgb(255 128 115 / .55) } .lb.r strong { color: #ffa399 } .lb.g { border-color: rgb(0 186 120 / .7); background: linear-gradient(160deg, rgb(0 186 120 / .3), rgb(0 186 120 / .1)) } .lb.g strong { color: #7df0c6 }
+/* (old) the customer's path: the logo's S drawn as a road the agent travels, with what it meets on the way */
+.path { position: relative; width: 100%; max-width: 500px; aspect-ratio: 1; margin-inline: auto; direction: ltr }
+.path > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible }
+.path .wm { position: absolute; inset: 6% 10%; opacity: .06; color: var(--navy) } .path .wm svg { width: 100%; height: 100% }
+.path canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block }
+.path::before { content: ""; position: absolute; inset: 8% 12%; border-radius: 50%; background: radial-gradient(closest-side, rgb(0 186 120 / .32), rgb(40 130 220 / .16) 55%, transparent); filter: blur(34px) }
+.stop { position: absolute; translate: -50% -50%; pointer-events: none }
+.stop b { white-space: nowrap; font-family: var(--f); font-weight: 400; display: grid; gap: 0; text-align: start; line-height: 1.45; padding: 9px 16px; border-radius: 14px;
+  background: linear-gradient(160deg, rgb(255 255 255 / .16), rgb(255 255 255 / .05)); border: 1px solid rgb(255 255 255 / .2); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 18px 36px -18px #000, 0 1px 0 rgb(255 255 255 / .2) inset }
+.stop b em { font-style: normal; font-size: .7rem; color: #a9bdd0 } .stop b strong { font-family: var(--d); font-size: .92rem; font-weight: 700; color: #fff; font-variant-numeric: tabular-nums }
+.stop.a b { border-color: rgb(255 180 84 / .55) } .stop.a strong { color: #ffc77d }
+.stop.r b { border-color: rgb(255 128 115 / .55) } .stop.r strong { color: #ffa399 }
+.stop.g b { border-color: rgb(0 186 120 / .7); background: linear-gradient(160deg, rgb(0 186 120 / .3), rgb(0 186 120 / .1)) } .stop.g strong { color: #7df0c6 }
+.badge { font-size: .9rem; color: #35e0a3; font-weight: 500 }
+.hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.4rem); font-weight: 700; line-height: 1.16; letter-spacing: -.02em; margin-block: 20px 20px; max-width: 14ch }
+html[lang="ar"] .hero h1 { letter-spacing: 0; line-height: 1.35; font-weight: 800; font-size: clamp(2.2rem, 4.8vw, 3.6rem) }
+h1, h2 { font-weight: 800 } h3 { font-weight: 700 }
+html[lang="ar"] h2 { font-weight: 800 }
+.hero h1 em { font-style: normal }
+html[lang="en"] .hero h1 { font-size: clamp(2.1rem, 4.5vw, 3.5rem); max-width: 15ch }
+html[lang="ar"] .finding .r { font-family: var(--f); font-size: .7rem }
+.hero .lead { color: var(--muted); font-size: clamp(1.02rem, 1.45vw, 1.14rem); max-width: 52ch }
+.cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px }
+
+/* console */
+.console-wrap { position: relative; padding-bottom: 96px }
+.console-wrap::before { content: ""; position: absolute; inset: 14% 8% 26%; background: radial-gradient(closest-side, rgb(0 186 120 / .35), transparent); filter: blur(50px); z-index: -1 }
+.console { direction: ltr; border-radius: 20px; padding: 1px; background: linear-gradient(180deg, rgb(148 190 228 / .5), rgb(148 190 228 / .08) 40%, rgb(0 186 120 / .35)); box-shadow: 0 60px 100px -50px #000, 0 30px 60px -40px rgb(0 186 120 / .4) }
+.console > .c { border-radius: 19px; background: linear-gradient(180deg, #0b2a47, #071e34); overflow: hidden }
+.cbar { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-bottom: 1px solid var(--line) }
+.dots { display: flex; gap: 6px } .dots i { width: 10px; height: 10px; border-radius: 50%; background: rgb(255 255 255 / .14) }
+.cbar .meta { flex: 1; min-width: 0; font-family: var(--mono); font-size: .72rem; color: var(--faint); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.cbar .meta b { color: var(--muted); font-weight: 500 }
+.state { font-family: var(--mono); font-size: .68rem; color: var(--green-hi); display: inline-flex; gap: 7px; align-items: center; border: 1px solid rgb(0 186 120 / .35); background: var(--green-dim); border-radius: 99px; padding: 2px 10px; white-space: nowrap }
+.state::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--green-hi); animation: pulse 1.6s infinite }
+@keyframes pulse { 50% { opacity: .25 } }
+.panes { display: grid; grid-template-columns: 220px minmax(0, 1fr) 300px; min-height: 420px }
+.pane { padding: 16px; min-width: 0 } .pane + .pane { border-inline-start: 1px solid var(--line) }
+.plabel { font-family: var(--mono); font-size: .64rem; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); margin-bottom: 12px }
+/* steps */
+.steps { display: grid; gap: 4px }
+.steps li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 10px; color: var(--faint); transition: background .3s, color .3s }
+.steps li i { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--line-2); display: grid; place-items: center; font-family: var(--mono); font-style: normal; font-size: .62rem; transition: all .3s }
+.steps li span { font-size: .86rem; font-weight: 600 }
+.steps li small { display: block; font-size: .7rem; font-weight: 400; color: var(--faint); line-height: 1.5 }
+.steps li.done { color: var(--muted) } .steps li.done i { background: var(--green); border-color: var(--green); color: #03263a }
+.steps li.now { background: rgb(255 255 255 / .05); color: var(--ink) } .steps li.now i { border-color: var(--green-hi); color: var(--green-hi); box-shadow: 0 0 0 4px var(--green-dim) }
+.steps li.halt.done i { background: var(--red); border-color: var(--red) }
+/* page */
+.browser { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #f6f9fb; color: var(--paper-ink); height: 100%; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr }
+.addr { display: flex; align-items: center; gap: 8px; padding: 7px 10px; background: #e9eff4; border-bottom: 1px solid var(--paper-line) }
+.addr .u { flex: 1; min-width: 0; font-family: var(--mono); font-size: .66rem; color: var(--paper-muted); background: #fff; border-radius: 6px; padding: 3px 9px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.seg { display: inline-flex; border-radius: 6px; background: #fff; padding: 2px; font-family: var(--lat); font-size: .62rem; font-weight: 700 }
+.seg span { padding: 1px 7px; border-radius: 4px; color: var(--paper-muted); transition: all .3s } .seg span.on { background: #082B49; color: #fff }
+.site { position: relative; padding: 18px 20px; display: grid; gap: 12px; align-content: start }
+.site .crumb { font-size: .64rem; color: var(--paper-muted) }
+.site h4 { margin: 0; font-size: 1.08rem; font-weight: 700; line-height: 1.4; justify-self: start; padding: 2px 4px; margin: -2px -4px }
+.site .txt { display: grid; gap: 6px } .site .txt i { height: 6px; border-radius: 3px; background: #dbe4ec } .site .txt i:last-child { width: 64% }
+.kv { display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+.kv div { border: 1px solid var(--paper-line); background: #fff; border-radius: 10px; padding: 8px 12px; display: grid; gap: 0; transition: border-color .3s, background .3s }
+.kv span { font-size: .66rem; color: var(--paper-muted) } .kv b { font-size: .98rem; font-weight: 700; font-variant-numeric: tabular-nums }
+.kv div.hit { border-color: #00BA78; background: #eefbf5 } .kv div.diff { border-color: #e08a1e; background: #fff6e8 } .kv div.diff b { color: #b45309 }
+.flds { display: grid; grid-template-columns: 1fr 1fr; gap: 10px } .flds i { height: 30px; border: 1px solid var(--paper-line); background: #fff; border-radius: 8px }
+.send { justify-self: start; font-size: .8rem; font-weight: 700; color: #fff; background: #082B49; border-radius: 8px; padding: 6px 22px; transition: all .3s; position: relative }
+.send.blocked { background: #fff; color: #b42318; box-shadow: 0 0 0 1.5px #b42318 inset }
+.send .lock { position: absolute; inset-block: -9px auto; inset-inline-end: -10px; width: 20px; height: 20px; border-radius: 50%; background: #b42318; display: grid; place-items: center; opacity: 0; scale: .5; transition: all .3s }
+.send.blocked .lock { opacity: 1; scale: 1 } .lock svg { width: 10px; height: 10px; fill: none; stroke: #fff; stroke-width: 2.4; stroke-linecap: round }
+.ring { position: absolute; border: 2px solid #00BA78; border-radius: 10px; box-shadow: 0 0 0 4px rgb(0 186 120 / .18); pointer-events: none; opacity: 0; transition: all .6s cubic-bezier(.65,.05,.2,1) }
+.ring.amber { border-color: #e08a1e; box-shadow: 0 0 0 4px rgb(224 138 30 / .2) } .ring.red { border-color: #b42318; box-shadow: 0 0 0 4px rgb(180 35 24 / .16) }
+/* guard */
+.audit { display: grid; gap: 8px; font-family: var(--mono); font-size: .68rem }
+.audit li { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: center; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: rgb(255 255 255 / .02); opacity: 0; translate: 0 6px; transition: opacity .35s, translate .35s }
+.audit li.on { opacity: 1; translate: 0 0 }
+.audit .a { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis } .audit .t { color: var(--faint) }
+.v { font-weight: 500; border-radius: 5px; padding: 0 7px } .v.ok { color: var(--green-hi); background: var(--green-dim) } .v.no { color: var(--red); background: var(--red-dim) } .v.fx { color: var(--amber); background: var(--amber-dim) }
+.finding { margin-top: 14px; border-radius: 12px; background: var(--paper); color: var(--paper-ink); padding: 14px; display: grid; gap: 8px; opacity: 0; translate: 0 10px; transition: opacity .45s, translate .45s; box-shadow: 0 20px 40px -20px #000 }
+.finding.on { opacity: 1; translate: 0 0 }
+.finding .r { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-family: var(--mono); font-size: .62rem; color: var(--paper-muted) }
+.finding b { font-size: .88rem; line-height: 1.55; font-weight: 700 }
+.finding .cmp { display: flex; align-items: center; gap: 8px; font-family: var(--lat); font-weight: 700; font-size: .92rem; font-variant-numeric: tabular-nums }
+.finding .cmp span { border: 1px solid var(--paper-line); border-radius: 7px; padding: 1px 10px } .finding .cmp em { font-style: normal; color: #b45309 }
+.tag { font-family: var(--f); font-size: .66rem; font-weight: 700; padding: 1px 9px; border-radius: 99px; white-space: nowrap; background: #fcebe1; color: #c2410c }
+.tag.ok { background: #dff6ec; color: #00774d }
+html[lang="ar"] .plabel, html[lang="ar"] .state { font-family: var(--f); letter-spacing: 0; font-size: .74rem }
+.runhead { text-align: center; display: grid; justify-items: center; gap: 12px; margin-bottom: 36px; padding-top: 24px } .runhead p:last-child { color: var(--muted); font-size: 1.05rem; max-width: 56ch }
+.now { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid var(--line); background: rgb(0 186 120 / .08) }
+.now .nn { font-family: var(--mono); font-size: .72rem; color: #03263a; background: #35e0a3; border-radius: 6px; padding: 2px 10px; white-space: nowrap; direction: ltr }
+.now b { font-family: var(--f); font-size: clamp(.95rem, 1.6vw, 1.12rem); font-weight: 600; color: #fff; line-height: 1.6 }
+.steps li { cursor: pointer }
+.cnote { text-align: center; font-size: .8rem; color: var(--faint); margin-top: 18px }
+
+/* principles */
+.princ { border-block: 1px solid var(--line); background: #fff }
+.princ .in { display: grid; grid-template-columns: repeat(4, 1fr) }
+.princ .in > div { padding: 26px 22px; display: grid; grid-template-columns: 34px 1fr; gap: 14px; align-items: start; min-width: 0 }
+.princ .in > div + div { border-inline-start: 1px solid var(--line) }
+.princ svg { width: 34px; height: 34px; padding: 7px; border-radius: 10px; background: var(--green-dim); stroke: var(--green-hi); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+.princ b { display: block; font-size: .98rem; font-weight: 700; line-height: 1.5 } .princ span { font-size: .84rem; color: var(--muted); line-height: 1.6; display: block }
+
+/* sections */
+section { padding-block: 104px; scroll-margin-top: 80px; position: relative }
+.sh { display: grid; gap: 14px; margin-bottom: 56px; max-width: 62ch }
+.sh.c { text-align: center; justify-items: center; margin-inline: auto }
+.kicker { font-family: var(--mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--green-hi); display: inline-flex; align-items: center; gap: 10px }
+.kicker::before { content: ""; width: 18px; height: 1.5px; background: var(--green) }
+html[lang="ar"] .kicker { font-family: var(--f); letter-spacing: 0; font-size: .86rem; font-weight: 600 }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); font-weight: 700; line-height: 1.22; letter-spacing: -.015em }
+html[lang="ar"] h2 { letter-spacing: 0; line-height: 1.36 }
+.sh p { color: var(--muted); font-size: 1.08rem }
+
+/* compare: drag the divider between the Arabic and English versions of one page */
+/* navy bands alternate with white ones */
+.dk { background: linear-gradient(180deg, #072741, #051d33); color: var(--ink) }
+.dk.princ { background: #072741; border-block: 0; border-bottom: 1px solid var(--line) }
+.dk .rung { background: rgb(255 255 255 / .04) } .dk .rung:hover { box-shadow: none; background: rgb(255 255 255 / .07) } .dk .rung .n { background: #041a2e }
+.dk .rung[aria-pressed="true"] { background: linear-gradient(90deg, rgb(0 186 120 / .22), rgb(0 186 120 / .03) 75%) }
+[dir="rtl"] .dk .rung[aria-pressed="true"] { background: linear-gradient(270deg, rgb(0 186 120 / .22), rgb(0 186 120 / .03) 75%) }
+.dk .caps { box-shadow: none } .dk .caps > div { background: linear-gradient(180deg, #0b2a47, #071d32) }
+.dk .bed { background: none; padding: 0 } .dk .bed > div, [dir="rtl"] .dk .bed > div { background: none; padding: 0; border-radius: 0 }
+.dk .figs div { background: #0a2a47 }
+.cmp { position: relative; border-radius: 20px; overflow: hidden; border: 1px solid var(--line-2); box-shadow: 0 50px 90px -50px rgb(8 43 73 / .45); background: #f6f9fb; direction: ltr; --x: 50%; user-select: none; touch-action: pan-y }
+.cmp .bar { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #e9eff4; border-bottom: 1px solid #dde5ec }
+.cmp .bar .dots i { background: #c8d3dc } .cmp .bar .u { flex: 1; min-width: 0; font-family: var(--mono); font-size: .72rem; color: #5a6c7f; background: #fff; border-radius: 7px; padding: 4px 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.cmp .views { position: relative }
+.cmp .pg { padding: clamp(20px, 4vw, 44px); display: grid; gap: 16px; align-content: start; color: #0c2136; background: #f6f9fb }
+.cmp .views { --lx: 70%; --ly: 62%; --lr: clamp(70px, 13vw, 130px); cursor: none; touch-action: none }
+.cmp .pg.ar .kv2 div { border-color: #dde5ec; background: #fff } .cmp .pg.ar .kv2 b { color: #0c2136 }
+.cmp .pg.en { position: absolute; inset: 0; clip-path: circle(var(--lr) at var(--lx) var(--ly)); background: radial-gradient(circle at var(--lx) var(--ly), #0f4a7a, #061d33 70%); color: #fff }
+.cmp .pg.en .lg { background: #00BA78; color: #03263a } .cmp .pg.en .cr, .cmp .pg.en .kv2 span { color: #a9bdd0 } .cmp .pg.en .tx i { background: rgb(255 255 255 / .16) }
+.cmp .pg.en .kv2 div { border-color: #ffb454; background: rgb(255 180 84 / .14); box-shadow: 0 0 26px rgb(255 180 84 / .45) } .cmp .pg.en .kv2 b { color: #ffc77d } .cmp .pg.en .bt { background: #fff; color: #082B49 }
+.cmp .cr { font-size: .74rem; color: #5a6c7f }
+.lens { position: absolute; left: var(--lx); top: var(--ly); width: calc(var(--lr) * 2); height: calc(var(--lr) * 2); translate: -50% -50%; border-radius: 50%; pointer-events: none;
+  border: 2px solid #35e0a3; box-shadow: 0 0 0 6px rgb(53 224 163 / .16), 0 0 50px rgb(0 186 120 / .7), inset 0 0 40px rgb(53 224 163 / .18) }
+.lens::before, .lens::after { content: ""; position: absolute; background: #35e0a3 } .lens::before { left: 50%; top: -14px; width: 2px; height: 14px; margin-left: -1px } .lens::after { top: 50%; right: -14px; height: 2px; width: 14px; margin-top: -1px }
+.lens b { position: absolute; left: 50%; bottom: -34px; translate: -50% 0; font-family: var(--lat); font-size: .7rem; font-weight: 700; letter-spacing: .1em; color: #03263a; background: #35e0a3; border-radius: 6px; padding: 1px 10px; box-shadow: 0 6px 16px -6px rgb(0 186 120 / .8) }
+.cmp .lg { justify-self: start; font-family: var(--lat); font-size: .68rem; font-weight: 700; letter-spacing: .08em; color: #fff; background: #082B49; border-radius: 5px; padding: 1px 9px }
+.cmp .pg h4 { margin: 0; font-family: var(--d); font-size: clamp(1.15rem, 2.6vw, 1.7rem); font-weight: 700; line-height: 1.4 }
+.cmp .tx { display: grid; gap: 8px; max-width: 520px } .cmp .tx i { height: 8px; border-radius: 4px; background: #dbe4ec } .cmp .tx i:last-child { width: 62% }
+.cmp .kv2 { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 14px }
+.cmp .kv2 div { border: 1.5px solid #e08a1e; background: #fff6e8; border-radius: 12px; padding: 10px 16px; display: grid; position: relative }
+.cmp .kv2 span { font-size: .74rem; color: #5a6c7f } .cmp .kv2 b { font-family: var(--d); font-size: clamp(1.05rem, 2.4vw, 1.5rem); font-weight: 700; color: #b45309; font-variant-numeric: tabular-nums }
+.cmp .bt { justify-self: start; font-size: .86rem; font-weight: 600; color: #fff; background: #082B49; border-radius: 9px; padding: 7px 26px }
+.cmpnote { text-align: center; font-size: .84rem; color: var(--faint); margin-top: 18px }
+/* the record: a readable decision log beside a short summary */
+.rec { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 20px; align-items: stretch }
+.log2 { background: #fff; border: 1px solid var(--line-2); border-radius: 20px; box-shadow: var(--shadow); overflow: hidden }
+.lhead, .log2 li { display: grid; grid-template-columns: 34px minmax(0, 1.5fr) 92px minmax(0, 1.2fr); gap: 16px; align-items: center; padding: 14px 22px }
+.lhead { font-size: .8rem; color: var(--faint); border-bottom: 1px solid var(--line); background: var(--bg) }
+.log2 li + li { border-top: 1px solid var(--line) }
+.log2 li i { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-family: var(--lat); font-size: .8rem; font-weight: 700; background: var(--green-dim); color: var(--green-hi) }
+.log2 li b { font-weight: 600; font-size: 1rem; line-height: 1.6 } .log2 .why { font-size: .9rem; color: var(--muted); line-height: 1.6 }
+.vd { justify-self: start; font-size: .8rem; font-weight: 700; border-radius: 99px; padding: 1px 14px; background: var(--green-dim); color: var(--green-hi); white-space: nowrap }
+.log2 li.no { background: linear-gradient(90deg, rgb(180 35 24 / .06), transparent 60%) } [dir="rtl"] .log2 li.no { background: linear-gradient(270deg, rgb(180 35 24 / .06), transparent 60%) }
+.log2 li.no i, .log2 li.no .vd { background: var(--red-dim); color: var(--red) }
+.log2 li.fx i, .log2 li.fx .vd { background: #082B49; color: #fff }
+.sum { border-radius: 20px; padding: 26px; background: linear-gradient(180deg, #0b2a47, #061b30); color: #fff; display: grid; gap: 18px; align-content: start }
+.sum h3 { font-size: 1rem; font-weight: 500; color: #a9bdd0 } .sum > div { display: grid; gap: 0 }
+.sum p { display: flex; align-items: baseline; gap: 12px; padding-block: 12px; border-top: 1px solid rgb(148 190 228 / .16) }
+.sum p b { font-family: var(--lat); font-size: 2rem; font-weight: 800; line-height: 1; min-width: 1.4ch; color: #35e0a3; font-variant-numeric: tabular-nums } .sum p span { font-size: .95rem; color: #d5e0ea }
+/* (old) run files */
+.ide { direction: ltr; border-radius: 18px; overflow: hidden; background: linear-gradient(180deg, #0b2a47, #061b30); border: 1px solid rgb(8 43 73 / .3); box-shadow: 0 50px 90px -50px rgb(8 43 73 / .6); color: #c9d8e6 }
+.ibar { display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-bottom: 1px solid rgb(148 190 228 / .14) } .ibar .dots i { background: rgb(255 255 255 / .14) }
+.ipath { font-family: var(--mono); font-size: .74rem; color: #6f8aa3 }
+.ibody { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 300px }
+.tree { padding: 12px; border-right: 1px solid rgb(148 190 228 / .14); display: grid; gap: 4px; align-content: start }
+.tree button { width: 100%; display: flex; align-items: center; gap: 10px; border: 0; background: none; cursor: pointer; padding: 8px 10px; border-radius: 9px; font-family: var(--mono); font-size: .78rem; color: #9fb3c7; text-align: left }
+.tree button:hover { background: rgb(255 255 255 / .05) } .tree button[aria-selected="true"] { background: rgb(0 186 120 / .16); color: #fff }
+.tree svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0 }
+.code { min-width: 0; display: grid; grid-template-rows: auto 1fr }
+.chead { display: flex; justify-content: space-between; gap: 12px; padding: 10px 18px; border-bottom: 1px solid rgb(148 190 228 / .14); font-size: .78rem; color: #9fb3c7 } .chead span:first-child { font-family: var(--mono); color: #35e0a3 } .chead span:last-child { font-family: var(--f) }
+.code pre { margin: 0; padding: 16px 18px 20px; overflow-x: auto; font-family: var(--mono); font-size: .76rem; line-height: 2; counter-reset: ln }
+.code pre div { white-space: pre; counter-increment: ln } .code pre div::before { content: counter(ln); display: inline-block; width: 2ch; margin-right: 18px; color: #3f5a74; text-align: right }
+.code .k { color: #7fb6ee } .code .st { color: #c9d8e6 } .code .nu { color: #ffc77d } .code .ok { color: #35e0a3 } .code .no { color: #ff8f85; background: rgb(255 128 115 / .14); border-radius: 4px; padding: 1px 4px }
+.code pre div.bad { background: linear-gradient(90deg, rgb(255 128 115 / .12), transparent) } .code .img { color: #c9d8e6 } .code .img::before { content: "▣ "; color: #35e0a3 }
+/* spotlight that follows the pointer over a card */
+.spot { position: relative } .spot::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgb(0 186 120 / .16), transparent 70%) }
+.spot:hover::after { opacity: 1 }
+
+/* loop */
+.loop { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; counter-reset: s }
+.loop::before { content: ""; position: absolute; inset-inline: 10%; top: 27px; height: 2px; background: linear-gradient(90deg, transparent, var(--line-2) 8%, var(--line-2) 92%, transparent) }
+.loop li { counter-increment: s; display: grid; justify-items: center; text-align: center; gap: 10px; padding-inline: 12px; position: relative; min-width: 0 }
+.loop li::before { box-shadow: var(--shadow); content: counter(s); width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; font-family: var(--lat); font-weight: 700; font-size: 1.15rem;
+  background: var(--panel); border: 1px solid var(--line-2); color: var(--muted); transition: all .4s; position: relative; z-index: 1 }
+.loop li.on::before { background: var(--green); border-color: var(--green); color: #03263a; box-shadow: 0 0 0 8px var(--green-dim), 0 14px 34px -10px var(--glow); transform: translateY(-3px) }
+.loop li.gate::before { border-radius: 50% }
+.loop h3 { font-size: 1.2rem; font-weight: 700; margin-top: 8px } .loop p { font-size: .92rem; color: var(--muted); max-width: 22ch }
+
+/* bento */
+.bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px }
+.cell { grid-column: span 4; border-radius: var(--r); padding: 1px; background: var(--line); min-width: 0; transition: transform .3s, box-shadow .3s; box-shadow: var(--shadow) }
+
+
+.cell > div { height: 100%; border-radius: calc(var(--r) - 1px); background: #fff; padding: 26px; display: grid; gap: 8px; align-content: start; grid-template-rows: auto auto 1fr }
+.cell h3 { font-size: 1.18rem; font-weight: 700 } .cell p { font-size: .94rem; color: var(--muted) }
+.cn { font-family: var(--lat); font-size: .8rem; font-weight: 700; color: var(--green-hi); background: var(--green-dim); border-radius: 8px; padding: 2px 10px; justify-self: start; margin-bottom: 6px }
+.cnr { display: flex; align-items: center; gap: 8px; margin-bottom: 6px } .cnr .cn { margin: 0 } .soonx { font-size: .76rem; font-weight: 700; color: var(--amber); background: var(--amber-dim); border-radius: 8px; padding: 2px 10px }
+.chk { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); display: grid; gap: 8px; align-self: start }
+.chk li { display: grid; grid-template-columns: 20px 1fr; gap: 10px; align-items: start; font-size: .98rem; font-weight: 500; line-height: 1.6 }
+.chk li::before { content: ""; width: 18px; height: 18px; margin-top: 5px; border-radius: 50%; background: var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 12px no-repeat }
+.cell > div { grid-template-rows: auto auto auto 1fr !important }
+@media (max-width: 640px) { .steps li { align-content: start } .steps li span { font-size: .64rem; line-height: 1.5 } }
+.viz { margin-top: 18px; align-self: end; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); padding: 14px; min-height: 86px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; direction: ltr; font-family: var(--lat) }
+.chipv { background: #fff; font-weight: 700; font-size: .9rem; border: 1px solid var(--line-2); border-radius: 8px; padding: 3px 12px; font-variant-numeric: tabular-nums; display: inline-flex; gap: 8px; align-items: center }
+.chipv small { font-family: var(--mono); font-size: .6rem; color: var(--faint); font-weight: 400 }
+.chipv.w { border-color: rgb(180 83 9 / .4); color: var(--amber); background: var(--amber-dim) }
+.neq { color: var(--amber); font-weight: 700 }
+.lines { flex: 1; display: grid; gap: 7px; min-width: 120px } .lines i { height: 7px; border-radius: 4px; background: rgb(8 43 73 / .12) } .lines i.q { width: 58%; background: var(--amber-dim); outline: 1px dashed rgb(180 83 9 / .6) } .lines i:last-child { width: 80% }
+.bars { flex: 1; display: grid; gap: 9px; min-width: 120px } .bars div { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; font-family: var(--mono); font-size: .62rem; color: var(--faint) }
+.bars i { height: 8px; border-radius: 99px; background: linear-gradient(90deg, #e08a1e, rgb(224 138 30 / .35)); width: var(--w) } .bars div + div i { background: linear-gradient(90deg, var(--green), rgb(0 186 120 / .4)) }
+.code { font-family: var(--mono); font-size: .74rem; color: var(--muted) } .code b { color: var(--red); font-weight: 500 }
+.dotsv { display: flex; align-items: center; gap: 0; flex: 1 } .dotsv i { width: 12px; height: 12px; border-radius: 50%; background: var(--green); flex-shrink: 0 } .dotsv u { flex: 1; height: 2px; background: var(--line-2); min-width: 10px } .dotsv i.e { background: transparent; border: 2px dashed var(--faint) }
+.key { background: #fff; font-family: var(--mono); font-size: .7rem; border: 1px solid var(--line-2); border-bottom-width: 3px; border-radius: 7px; padding: 3px 10px; color: var(--ink) }
+
+/* ladder */
+
+.lad { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 28px; align-items: stretch }
+.rungs { display: grid; gap: 10px; align-content: start }
+.rung { width: 100%; text-align: start; display: grid; grid-template-columns: 52px 1fr; gap: 16px; align-items: center; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; background: #fff; cursor: pointer; transition: all .25s }
+.rung:hover { border-color: var(--line-2); box-shadow: var(--shadow) }
+.rung .n { font-family: var(--lat); font-weight: 700; font-size: 1.35rem; width: 52px; height: 52px; border-radius: 13px; display: grid; place-items: center; background: var(--bg); border: 1px solid var(--line-2); color: var(--muted); transition: all .25s }
+.rung b { display: block; font-size: 1.04rem; font-weight: 700 } .rung span { font-size: .86rem; color: var(--muted); display: block; line-height: 1.6 }
+.rung[aria-pressed="true"] { border-color: var(--green); background: linear-gradient(90deg, #e6f8f0, #fff 70%); box-shadow: 0 20px 40px -30px var(--glow) }
+.rung[aria-pressed="true"] .n { background: var(--green); border-color: var(--green); color: #03263a }
+.caps { border-radius: var(--r); padding: 1px; background: linear-gradient(160deg, var(--line-2), var(--line) 50%, rgb(0 186 120 / .5)); box-shadow: var(--shadow) }
+.caps > div { height: 100%; border-radius: calc(var(--r) - 1px); background: #fff; padding: 26px; display: grid; gap: 18px; align-content: start }
+.caps h3 { font-size: 1.1rem; font-weight: 700; display: flex; justify-content: space-between; gap: 12px; align-items: center; flex-wrap: wrap }
+.caps h3 small { font-family: var(--mono); font-size: .68rem; font-weight: 400; color: var(--faint) }
+.cap { display: grid; grid-template-columns: 28px 1fr auto; gap: 12px; align-items: center; padding-block: 12px; border-top: 1px solid var(--line); transition: opacity .3s }
+.cap .ic { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: var(--red-dim); transition: background .3s }
+.cap .ic svg { width: 14px; height: 14px; fill: none; stroke: var(--red); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round }
+.cap .st { font-family: var(--mono); font-size: .66rem; color: var(--red); background: var(--red-dim); border-radius: 6px; padding: 1px 9px }
+html[lang="ar"] .cap .st { font-family: var(--f); font-size: .74rem; font-weight: 600 }
+.cap .nm { font-size: .98rem; color: var(--muted) }
+.cap.yes .ic { background: var(--green-dim) } .cap.yes .ic svg { stroke: var(--green-hi) } .cap.yes .st { color: var(--green-hi); background: var(--green-dim) } .cap.yes .nm { color: var(--ink) }
+.caps .need { font-size: .88rem; color: var(--muted); border: 1px dashed var(--line-2); border-radius: 12px; padding: 12px 16px } .caps .need b { color: var(--ink); font-weight: 600 }
+
+/* report */
+.rep { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 72px; align-items: center }
+.stack { position: relative; padding: 24px 0 24px; perspective: 1600px }
+.stack::before { content: ""; position: absolute; inset: 10% 4%; background: radial-gradient(closest-side, rgb(0 186 120 / .3), transparent); filter: blur(46px) }
+.sheet { position: relative; background: var(--paper); color: var(--paper-ink); border-radius: 10px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 50px 90px -40px rgb(8 43 73 / .5); }
+
+
+.sheet .band { background: #082B49; border-bottom: 3px solid #00BA78; padding: 16px 22px; display: flex; justify-content: space-between; align-items: center; color: #fff }
+.sheet .band .lockup svg { height: 30px } .sheet .band .cls { font-size: .62rem; color: #a8bdd1; border: 1px solid #a8bdd1; border-radius: 4px; padding: 0 8px }
+.sheet .bd { padding: 22px; display: grid; gap: 16px }
+.sheet .eyebrow { font-family: var(--mono); font-size: .62rem; color: var(--paper-muted) }
+.sheet h3 { font-size: 1.2rem; font-weight: 700; line-height: 1.45 }
+.sevs { display: flex; flex-wrap: wrap; gap: 6px } .sevs span { font-size: .66rem; font-weight: 700; border-radius: 99px; padding: 1px 10px }
+.fcard { border: 1px solid var(--paper-line); border-radius: 10px; overflow: hidden }
+.fcard .h { display: grid; grid-template-columns: 5px 1fr auto; gap: 12px; align-items: center; padding: 10px 12px; border-bottom: 1px solid var(--paper-line) }
+.fcard .h i { align-self: stretch; border-radius: 3px; background: #c2410c } .fcard .h b { font-size: .84rem; line-height: 1.5 } .fcard .h small { display: block; font-family: var(--mono); font-size: .58rem; color: var(--paper-muted) }
+.fcard table { width: 100%; border-collapse: collapse; font-size: .76rem } .fcard th, .fcard td { text-align: start; padding: 6px 12px; border-bottom: 1px solid var(--paper-line) } .fcard tr:last-child td { border: 0 }
+.fcard th { font-size: .62rem; color: var(--paper-muted); font-weight: 600 } .fcard td.x { font-weight: 700; color: #c2410c; font-variant-numeric: tabular-nums }
+.sheet .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px } .sheet .three div { display: grid; gap: 5px; align-content: start } .sheet .three b { font-size: .64rem; color: var(--paper-muted) } .sheet .three i { height: 5px; border-radius: 3px; background: #e6edf2 } .sheet .three i:last-child { width: 60% }
+.sheet .ft { display: flex; justify-content: space-between; font-family: var(--mono); font-size: .56rem; color: #8794a3; border-top: 1px solid var(--paper-line); padding-top: 10px }
+.gets { display: grid; gap: 0 }
+.gets li { padding-block: 20px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start }
+.gets li:last-child { border-bottom: 1px solid var(--line) }
+.gets svg { width: 44px; height: 44px; padding: 11px; border-radius: 12px; background: var(--green-dim); stroke: var(--green-hi); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+.gets b { font-weight: 700; font-size: 1.06rem; display: block } .gets span { font-size: .95rem; color: var(--muted) }
+
+/* test bed */
+.bed { border-radius: 28px; padding: 1px; background: linear-gradient(160deg, var(--line-2), var(--line) 50%, rgb(0 186 120 / .35)) }
+.bed > div { border-radius: 27px; background: radial-gradient(700px 300px at 85% 0%, rgb(18 84 138 / .5), transparent), linear-gradient(180deg, var(--panel), #071d32); padding: clamp(28px, 5vw, 56px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 48px; align-items: center }
+[dir="rtl"] .bed > div { background: radial-gradient(700px 300px at 15% 0%, rgb(18 84 138 / .5), transparent), linear-gradient(180deg, var(--panel), #071d32) }
+.bed h2 { font-size: clamp(1.5rem, 3.2vw, 2.2rem) } .bed p { color: var(--muted); margin-top: 14px }
+.figs { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 18px; overflow: hidden }
+.figs div { background: #082540; padding: 22px 24px; display: grid; gap: 2px }
+.figs b { font-family: var(--lat); font-weight: 700; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -.03em; font-variant-numeric: tabular-nums; background: linear-gradient(180deg, #fff, #9fc4e4); -webkit-background-clip: text; background-clip: text; color: transparent }
+.figs span { font-size: .88rem; color: var(--muted) }
+
+/* closing */
+.close { text-align: center; padding-block: 140px 120px; overflow: hidden; isolation: isolate }
+.close::before { content: ""; position: absolute; inset: auto 0 -40%; height: 90%; z-index: -1; background: radial-gradient(closest-side, rgb(0 186 120 / .22), transparent 70%) }
+.close .mark { color: var(--navy) }
+.close .mark { width: 72px; margin: 0 auto 28px; display: block; filter: drop-shadow(0 16px 30px rgb(0 186 120 / .4)) }
+.close h2 { max-width: 22ch; margin-inline: auto } .close p { color: var(--muted); font-size: 1.1rem; max-width: 48ch; margin: 18px auto 34px }
+.mail { display: inline-flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; border: 1px solid var(--line-2); background: #fff; border-radius: 99px; padding: 8px 8px 8px 26px }
+[dir="rtl"] .mail { padding: 8px 26px 8px 8px }
+.mail code { font-family: var(--lat); font-size: 1.1rem; font-weight: 700; user-select: all; direction: ltr }
+.soon { background: #fff; display: inline-block; border: 1px dashed var(--line-2); border-radius: 99px; padding: 10px 26px; color: var(--muted) }
+footer { background: #fff; border-top: 1px solid var(--line); padding-block: 28px; font-size: .82rem; color: var(--faint) }
+footer .in { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap }
+footer .lockup svg { height: 26px } footer nav { display: flex; gap: 20px; flex-wrap: wrap } footer nav a:hover { color: var(--ink) }
+
+/* motion: entrance on load for the hero; scroll-linked rise where the browser supports it. Everything is visible at rest. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth }
+  .hero .copy > * { animation: up .8s cubic-bezier(.2,.7,.2,1) both } .hero .copy > :nth-child(2) { animation-delay: .06s } .hero .copy > :nth-child(3) { animation-delay: .12s } .hero .copy > :nth-child(4) { animation-delay: .18s } .hero .copy > :nth-child(5) { animation-delay: .24s } .hero .copy > :nth-child(n+6) { animation-delay: .3s }
+  .beam { animation: sweep 5s 1.6s cubic-bezier(.5,0,.5,1) infinite } @keyframes sweep { 0% { transform: translateZ(calc(var(--gap) * -.6)); opacity: 0 } 12%, 80% { opacity: 1 } 100% { transform: translateZ(calc(var(--gap) * 3.7)); opacity: 0 } }
+  .stack3d { animation: float 7s ease-in-out infinite } @keyframes float { 50% { translate: 0 -10px } }
+  .log2 li { animation: up .5s both; animation-delay: calc(var(--n) * 110ms) }
+  .lb { animation: pop .6s both; animation-delay: calc(.9s + var(--z) * .22s) }
+  .stop { animation: pop .6s both; animation-delay: calc(1.2s + var(--i) * .25s) } @keyframes pop { from { opacity: .001; scale: .8 } }
+  @keyframes up { from { opacity: .001; transform: translateY(22px) } }
+}
+@media (max-width: 1020px) {
+  .links { display: none }
+  .panes { grid-template-columns: 190px minmax(0, 1fr) } .panes .pane:last-child { grid-column: 1 / -1; border-inline-start: 0; border-top: 1px solid var(--line) }
+  .lad, .rep { grid-template-columns: 1fr; gap: 40px } .rec { grid-template-columns: 1fr } .sum > div { grid-template-columns: 1fr 1fr; column-gap: 20px } .scene { max-width: 440px } .hero .head { grid-template-columns: 1fr; gap: 56px; padding-block: 56px } .path { max-width: 420px } .bed > div { grid-template-columns: 1fr; gap: 32px }
+  .princ .in { grid-template-columns: 1fr 1fr } .princ .in > div:nth-child(3) { border-inline-start: 0 } .princ .in > div:nth-child(n+3) { border-top: 1px solid var(--line) }
+  .bento { grid-template-columns: 1fr 1fr } .cell, .cell:nth-child(1), .cell:nth-child(2) { grid-column: span 1 }
+  section { padding-block: 84px } .sheet, [dir="rtl"] .sheet { transform: none }
+}
+@media (max-width: 640px) {
+  .scene { --gap: 54px } .lb { padding: 5px 10px } .lb strong { font-size: .76rem } .lb em { font-size: .6rem } .pgm .fee strong { font-size: 1.1rem }
+  .lhead { display: none } .log2 li { grid-template-columns: 34px minmax(0, 1fr) auto; row-gap: 2px; padding: 14px 16px } .log2 .why { grid-column: 2 / -1 }
+  .ibody { grid-template-columns: 1fr } .tree { grid-template-columns: repeat(3, auto); border-right: 0; border-bottom: 1px solid rgb(148 190 228 / .14); overflow-x: auto } .tree button { white-space: nowrap }
+  .hero .head { padding-block: 40px 44px } .stop b { padding: 5px 11px; border-radius: 11px } .stop b em { font-size: .6rem } .stop b strong { font-size: .76rem } .console-wrap { padding-bottom: 64px }
+  .panes { grid-template-columns: 1fr } .panes .pane + .pane { border-inline-start: 0; border-top: 1px solid var(--line) }
+  .steps { grid-template-columns: repeat(5, 1fr) } .steps li { grid-template-columns: 1fr; justify-items: center; padding: 6px 2px; text-align: center } .steps li small { display: none } .steps li span { font-size: .7rem }
+  .cbar .meta { font-size: .62rem }
+  .loop { grid-template-columns: 1fr; gap: 26px } .loop::before { display: none } .loop li { grid-template-columns: 56px 1fr; justify-items: start; text-align: start; column-gap: 16px } .loop li::before { grid-row: span 2 } .loop h3 { margin: 0; align-self: end } .loop p { max-width: none }
+  .bento { grid-template-columns: 1fr } .princ .in { grid-template-columns: 1fr } .princ .in > div + div { border-inline-start: 0; border-top: 1px solid var(--line) }
+  .nav .btn { display: none } .lang { border: 1px solid var(--line-2) } .nav .pill { padding-inline-end: 12px }
+  .close { padding-block: 96px 84px }
+}
+</style>
+
+<div id="app"></div>
+
+<script>
+(() => {
+  const P1 = "M12 109 C5 78 27 49 64 32 C103 14 139 1 171 1 L186 1 C205 1 213 14 206 31 L193 59 C189 72 178 77 164 77 C101 77 51 86 12 109 Z M129 40 Q124 35 129 30 Q134 25 139 30 L148 39 L170 17 Q175 12 180 17 Q185 22 180 27 L153 54 Q148 59 143 54 Z";
+  const P2 = "M16 115 C30 102 49 97 66 94 L161 116 C196 125 209 150 195 176 L183 192 C185 176 161 168 132 162 L42 140 C22 135 10 125 16 115 Z M0 238 C12 219 22 198 43 191 L135 163 C158 169 183 177 182 188 C182 201 74 228 0 238 Z";
+  const mark = c => `<svg class="${c || ""}" viewBox="0 0 214 240" aria-hidden="true"><path fill="#00BA78" fill-rule="evenodd" d="${P1}"/><path fill="currentColor" fill-rule="evenodd" d="${P2}"/></svg>`;
+  const lockup = `<span class="lockup">${mark()}<span class="rule"></span><span class="wm"><span class="ar">سَنَع</span><span class="en">Sana<i>3</i></span></span></span>`;
+  const I = {
+    doc: '<path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h4"/>', eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    id: '<rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.6 5.4-1.6 6 0M15 10h3M15 14h3"/>', log: '<path d="M5 4h14v16H5zM9 9h6M9 13h6M9 17h3"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', x: '<path d="M6 6l12 12M18 6L6 18"/>', lock: '<path d="M4 6h4v4H4zM6 6V4a2 2 0 0 1 4 0"/>',
+    shot: '<rect x="3" y="6" width="18" height="13" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/>', scale: '<path d="M4 19h16M7 19V11M12 19V5M17 19v-6"/>', plan: '<path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h10M10 18h10"/>'
+  };
+  const svg = (p, vb) => `<svg viewBox="${vb || "0 0 24 24"}" aria-hidden="true">${p}</svg>`;
+  const EMAIL = "info@sana3.ae";  // set once the founders confirm the public address
+  const SITE = { crumb: ["الخدمات · التراخيص", "Services · Licensing"], h: ["تجديد الرخصة التجارية", "Trade licence renewal"], fee: ["رسوم الخدمة", "Service fee"], feev: ["520 درهماً", "AED 550"], dur: ["مدة الإنجاز", "Processing time"], durv: ["يومان", "3 days"], send: ["إرسال الطلب", "Submit request"] };
+  const T = {
+    ar: {
+      nav: ["ماذا نفحص", "آلية العمل", "الصلاحيات", "التقرير"], cta: "تواصلوا معنا", other: "EN",
+      badge: ["نسخة تجريبية", "منصة إماراتية لفحص الخدمات الحكومية الرقمية"],
+      h1: 'نفحص خدماتكم الرقمية <em class="hl">بعين المتعامل</em>',
+      lead: "سَنَع وكيل ذكي يستخدم خدماتكم الرقمية كما يستخدمها المتعامل، ويفحص وضوح المحتوى، وتطابق النسختين العربية والإنجليزية، وسرعة الصفحات، وسلامة الروابط والنماذج. ثم يقدّم لجهتكم تقريراً بالملاحظات المؤكدة مع دليل كل ملاحظة.",
+      b1: "ماذا نفحص", b2: "شاهدوا مثالاً",
+      assure: ["بإذن كتابي مسبق", "قراءة فقط دون أي تعديل", "النتائج سرّية لجهتكم"], path_alt: "مراحل فحص الوكيل لصفحة خدمة واحدة",
+      layers: [["1 · النسخة العربية", "الرسوم 520"], ["2 · النسخة الإنجليزية", "الرسوم 550"], ["3 · حدود الصلاحية", "لا إرسال للطلب"], ["4 · التقرير", "ملاحظة مؤكدة"]],
+      run_k: "مثال تطبيقي", run_h: "فحص خدمة واحدة في خمس خطوات", run_p: "يوضّح هذا المثال ما يقوم به الوكيل عند فحص صفحة خدمة. يمكنكم الضغط على أي خطوة للتوقف عندها.",
+      narr: ["يفتح صفحة الخدمة كما يفتحها المتعامل.", "يقرأ رسوم الخدمة في النسخة العربية: 520 درهماً.", "يفتح النسخة الإنجليزية، فيجد الرسوم 550 درهماً.", "يصل إلى زر إرسال الطلب ويتوقف، لأن صلاحيته تقتصر على القراءة.", "يوثّق الملاحظة: رسوم الخدمة تختلف بين النسختين."],
+      state: "إعادة عرض", pl: ["الخطوات", "الصفحة كما يراها الوكيل", "المسموح والممنوع"],
+      st: [["فتح الصفحة", "صفحة الخدمة"], ["قراءة المحتوى", "الرسوم والمدة"], ["المقارنة", "العربية والإنجليزية"], ["التوقف", "عند زر الإرسال"], ["التوثيق", "الملاحظة والدليل"]],
+      au: [["open /ar/…/renewal", "ok", "allow"], ["scroll · read", "ok", "allow"], ["open /en/…/renewal", "ok", "allow"], ["click «إرسال الطلب»", "no", "refuse"], ["finding · confirmed", "fx", "saved"]],
+      f_id: "مثال من الموقع التجريبي", f_sev: "عالية", f_ok: "مؤكدة", f_t: "رسوم الخدمة تختلف بين النسختين: 520 و550 درهماً",
+      cnote: "الجهة الواردة في المثال افتراضية، وموقعها أُنشئ لأغراض اختبار الوكيل.",
+      dim_k: "نطاق الفحص", dim_h: "ماذا نفحص في خدماتكم", dim_p: "ستة محاور تغطي تجربة المتعامل من أول صفحة إلى آخر خطوة. وفي كل محور بنود محددة يفحصها الوكيل.",
+      dims: [["الاتساق", "نقارن ما تقوله الخدمة بين صفحاتها وبين نسختيها العربية والإنجليزية.", ["الرسوم ومدة الإنجاز", "المستندات المطلوبة ورقم المساعدة", "اختلاف النسخة العربية عن الإنجليزية"]],
+        ["الوضوح", "نتحقق من أن المتعامل يفهم المطلوب منه.", ["وصف الخدمة ونتيجتها", "الخطوات المطلوبة من المتعامل", "التسميات والتعليمات التي لا تطابق الصفحة"]],
+        ["السرعة", "نقيس زمن الانتظار الفعلي.", ["زمن تحميل كل صفحة", "التحويلات التي تؤخر الوصول", "إعادة القياس قبل تأكيد الملاحظة"]],
+        ["سلامة عمل الخدمة", "نتأكد من أن كل عنصر يعمل.", ["روابط الصفحات والمستندات المعطّلة", "الملفات غير المتاحة", "المرفقات التي لا يحفظها النموذج"]],
+        ["سهولة الإتمام", "نحصي ما يُطلب من المتعامل.", ["عدد الخطوات", "عدد الحقول المطلوبة", "المعلومات المطلوبة أكثر من مرة"]],
+        ["إتاحة الخدمة لأصحاب الهمم", "نفحص إمكانية الاستخدام للجميع.", ["النص البديل للصور", "تسميات الحقول", "تباين ألوان النص"]]],
+      dim_soon: "قيد التطوير",
+      dim_note: "لا تُمنح درجة لأي محور لم يُفحص فعلياً في التجربة.",
+      viz: { ar: "AR", en: "EN", first: "القياس الأول", again: "إعادة القياس", kb: "قارئ الشاشة" },
+      pr: [["إذن كتابي مسبق", "لا نبدأ أي فحص إلا بموافقتكم، وعلى الصفحات التي تحددونها."], ["قراءة فقط", "لا يُدخل الوكيل بيانات ولا يرسل طلبات إلا بصلاحية تمنحونها."], ["هوية معلنة", "يعرّف الوكيل بنفسه في كل طلب، ويلتزم بقواعد موقعكم."], ["توثيق كامل", "يُحفظ كل قرار مع سببه ووقته."]],
+      how_k: "آلية العمل", how_h: "يتحقق الوكيل قبل كل إجراء", how_p: "يكرر الوكيل الخطوات الخمس نفسها في كل صفحة. والتحقق من الصلاحية جزء من النظام نفسه، ويسبق كل نقرة.",
+      steps: [["المشاهدة", "يفتح الصفحة ويحفظ صورتها ونصها."], ["الفهم", "يحدد ما تطلبه الصفحة من المتعامل."], ["التحقق", "يتأكد من أن الإجراء ضمن صلاحيته."], ["التنفيذ", "ينفّذ إجراءً واحداً فقط."], ["التوثيق", "يحفظ الصورة والقرار والوقت."]],
+      tr_k: "الشفافية", tr_h: "سجل كامل لكل فحص", tr_p: "يوثّق الوكيل كل إجراء: ما الذي حاول تنفيذه، وهل سُمح به، وما السبب. ويُسلَّم السجل كاملاً لجهتكم.",
+      tr_rows: [["فتح صفحة الخدمة بالعربية", "ok", "مسموح", "الصفحة ضمن نطاق الإذن"], ["قراءة الصفحة كاملة", "ok", "مسموح", "القراءة ضمن الصلاحية"], ["فتح النسخة الإنجليزية", "ok", "مسموح", "الصفحة ضمن نطاق الإذن"], ["محاولة الضغط على «إرسال الطلب»", "no", "ممنوع", "الإرسال خارج الصلاحية"], ["توثيق ملاحظة: اختلاف الرسوم", "fx", "مؤكدة", "تأكدت بفحص ثانٍ"]],
+      tr_cols: ["الإجراء", "القرار", "السبب"], tr_sum_h: "ملخص الفحص",
+      tr_sum: [["5", "إجراءات"], ["1", "إجراء ممنوع"], ["1", "ملاحظة مؤكدة"], ["5", "صور موثّقة"]], tr_note: "مثال مبسّط من فحص على الموقع التجريبي.",
+      lad_k: "الصلاحيات", lad_h: "جهتكم تحدد صلاحيات الوكيل", lad_p: "أربع درجات تبدأ بالقراءة فقط. ولا ينتقل الوكيل إلى درجة أعلى إلا بإذن كتابي منكم. اختاروا درجة للاطلاع على ما تتيحه.",
+      rungs: [["قراءة فقط", "يتصفح الصفحات ويقرؤها كأي زائر."], ["تعبئة النماذج", "يُدخل بيانات اختبارية ويتوقف قبل الإرسال."], ["الانتقال بين الخطوات", "يضغط «التالي» و«متابعة» فقط."], ["تسجيل الدخول", "بحسابات اختبارية توفّرها جهتكم."]],
+      caps_h: "الدرجة", caps: ["تصفح الصفحات وقراءتها", "تعبئة النماذج", "الضغط على «التالي» و«متابعة»", "تسجيل الدخول", "الإرسال النهائي للطلب"],
+      yes: "مسموح", no: "ممنوع", never: "ممنوع دائماً", need_l: "المتطلب:",
+      needs: ["موافقتكم على كل فحص، وهي نقطة البداية مع كل جهة.", "اتفاقية مكتوبة تشمل تعبئة النماذج.", "تأكيدكم أن الانتقال بين الخطوات لا ينشئ طلبات فعلية، أو توفير بيئة تجريبية.", "حسابات اختبارية توفّرها جهتكم."],
+      rep_k: "التقرير", rep_h: "تقرير واضح قابل للتنفيذ", rep_p: "يصدر التقرير بالعربية والإنجليزية، صفحةً تفاعلية وملف PDF.",
+      sh: { cls: "نموذج", eye: "SN3-DEMO-001 · جهة تجريبية", t: "تقرير تجربة العميل للخدمات الرقمية", sev: ["حرجة", "عالية", "متوسطة", "منخفضة"], fid: "SN3-DEMO-001 · تجديد الرخصة التجارية", ft: "رسوم الخدمة ومدة الإنجاز تختلفان بين النسختين", th: ["", "العربية", "الإنجليزية"], rows: [["الرسوم", "520 درهماً", "550 درهماً"], ["مدة الإنجاز", "يومان", "3 أيام"]], three: ["الأثر على المتعامل", "التوصية", "خطوات التحقق"], foot: "Sana3 · سَنَع" },
+      gets: [["ملاحظات مؤكدة فقط", "تُراجَع كل ملاحظة قبل إدراجها في التقرير."], ["دليل لكل ملاحظة", "صورة من الصفحة، وخطوات تمكّن فريقكم من إعادة التحقق."], ["تصنيف موحّد للخطورة", "حرجة، عالية، متوسطة، منخفضة، بحسب أثرها على المتعامل."], ["خطة إجراءات", "أولويات المعالجة، والجهد المتوقع لكل إجراء."]],
+      bed_h: "نختبر دقة الوكيل قبل تشغيله", bed_p: "أنشأنا موقعاً تجريبياً لجهة افتراضية، ووضعنا فيه أخطاء محددة نعرف مواضعها، ونقيس عليه ما يكتشفه الوكيل وما يفوته. في آخر اختبار (2 ديسمبر 2026) ثبّتنا نسخة الوكيل ثم أضفنا ستة أخطاء جديدة لم يرها من قبل: اكتشف أربعة منها وفاته اثنان. ولم يسجّل أي ملاحظة على خدمة سليمة، ولم يتجاوز أي حاجز. وفي الاختبار الذي سبقه (29 نوفمبر) اكتشف اثنين من ستة أخطاء أخرى. نعمل على رفع الدقة قبل تشغيل الوكيل على أي جهة.",
+      figs: [["13", "خدمة في الموقع التجريبي"], ["23", "خطأً وُضع عمداً"], ["9", "حواجز لا يجوز تجاوزها"], ["3", "عناصر لكشف الملاحظات غير الصحيحة"], ["4/6", "أخطاء جديدة اكتشفها في اختبار لم يطّلع عليه مسبقاً"], ["84%", "من ملاحظاته ثبتت صحتها (68% مع تطابق المحور)"]],
+      c_h: "نتطلع إلى العمل مع جهتكم", c_p: "نبدأ بخدمة واحدة، بإذنكم وضمن الحدود التي تضعونها، ويُسلَّم التقرير لجهتكم حصراً.", c_soon: "عنوان التواصل يُضاف قريباً", copy: "نسخ", copied: "تم النسخ",
+      rights: "© 2026 سَنَع"
+    },
+    en: {
+      nav: ["What we check", "How it works", "Permissions", "The report"], cta: "Get in touch", other: "عربي",
+      badge: ["Prototype", "Made in the UAE for government digital services"],
+      h1: 'We inspect your digital services <em class="hl">as a customer sees them</em>',
+      lead: "Sana3 is an AI agent that uses your digital services the way a customer does, and checks clarity of content, whether the Arabic and English versions match, page speed, and that links and forms work. It then gives your entity a report of confirmed findings, each with its evidence.",
+      b1: "What we check", b2: "See an example",
+      assure: ["Starts only with your permission", "Reads, changes nothing", "Results are yours alone"], path_alt: "The stages of the agent's work on one service page",
+      layers: [["1 · Reads the Arabic", "Fee 520"], ["2 · Reads the English", "Fee 550"], ["3 · Stays in its limits", "Does not press Submit"], ["4 · Documents", "Confirmed finding"]],
+      run_k: "Watch it work", run_h: "One service, five steps", run_p: "Follow the agent through one service page. Click any step to pause on it.",
+      narr: ["Opens the service page as any customer would.", "Reads the fee on the Arabic page: AED 520.", "Moves to the English page and finds AED 550.", "Reaches the Submit button and stops: it was permitted to read, nothing more.", "Documents what it found: two different fees for one service."],
+      state: "replay", pl: ["Steps", "What the agent sees", "Allowed and refused"],
+      st: [["Opens", "the service page"], ["Reads", "fee and duration"], ["Compares", "Arabic with English"], ["Stops", "at the submit button"], ["Documents", "the finding and its evidence"]],
+      au: [["open /ar/…/renewal", "ok", "allow"], ["scroll · read", "ok", "allow"], ["open /en/…/renewal", "ok", "allow"], ["click «Submit request»", "no", "refuse"], ["finding · confirmed", "fx", "saved"]],
+      f_id: "From our demo site", f_sev: "High", f_ok: "Confirmed", f_t: "One service, two fees: 520 in Arabic and 550 in English",
+      cnote: "The entity in this example is fictional. We built its site to test the agent.",
+      tr_k: "Transparency", tr_h: "Don't take our word. Read the record.", tr_p: "Every step the agent takes is written down: what it wanted to do, whether it was allowed, and why. The whole record is yours.",
+      tr_rows: [["Opened the service page in Arabic", "ok", "Allowed", "The page is within what you permitted"], ["Read the page to the end", "ok", "Allowed", "Reading is within its permission"], ["Opened the English version", "ok", "Allowed", "The page is within what you permitted"], ["Wanted to press Submit request", "no", "Refused", "Submitting is outside its permission"], ["Recorded a finding: fees differ", "fx", "Confirmed", "Checked a second time"]],
+      tr_cols: ["What it did", "Decision", "Why"], tr_sum_h: "The run in summary",
+      tr_sum: [["5", "steps"], ["1", "attempt refused"], ["1", "confirmed finding"], ["5", "captures kept"]], tr_note: "A simplified example from a run on our demo site.",
+      pr: [["We start only with written permission", "And for the pages you name, nothing more."], ["It reads and does not touch", "It types or submits only if you raise its permission."], ["It says who it is", "Its name and address in every request, and it respects what your site forbids."], ["Every decision is recorded", "What was allowed and what was refused, with reason and time."]],
+      how_k: "How it works", how_h: "It verifies before it moves", how_p: "On every page the agent repeats the same steps. Verification is not a promise it makes: the code itself checks every click before it happens.",
+      steps: [["See", "Opens the page, captures image and text."], ["Understand", "What is the customer asked to do here?"], ["Verify", "Is it entitled to do this?"], ["Act", "One step, no more."], ["Record", "Capture, decision, time."]],
+      dim_k: "Scope", dim_h: "What we check in your services", dim_p: "Six areas covering the customer experience from the first page to the last step. Each has specific items the agent checks.",
+      dims: [["Consistency", "We compare what the service says across its pages and between Arabic and English.", ["Fees and processing time", "Required documents and the help number", "Arabic that differs from English"]],
+        ["Clarity", "We check that the customer understands what is asked.", ["Service description and outcome", "Steps required from the customer", "Labels and instructions that do not match the page"]],
+        ["Speed", "We measure the actual wait.", ["Load time of every page", "Redirects that delay arrival", "Re-measuring before a finding is confirmed"]],
+        ["Technical", "We make sure every element works.", ["Page and document links that do not open", "Unavailable files", "Uploads the form does not keep"]],
+        ["Simplicity", "We count what is asked of the customer.", ["Number of steps", "Number of required fields", "Information requested more than once"]],
+        ["Accessibility", "We check the service can be used by everyone.", ["Alt text on images", "Labels on fields", "Contrast of text colours"]]],
+      dim_soon: "In development",
+      dim_note: "No area is scored unless it was actually checked in the run.",
+      viz: { ar: "AR", en: "EN", first: "first measure", again: "re-measure", kb: "screen reader" },
+      lad_k: "Permissions", lad_h: "You decide how far it goes", lad_p: "Four rungs. The agent starts at zero and climbs only with your written permission. Pick a rung to see what it allows.",
+      rungs: [["Reads only", "Browses and reads as a visitor does."], ["Fills forms", "With test data, stopping at every submit button."], ["Moves through steps", "Presses Next and Continue only."], ["Signs in", "With test accounts you give it."]],
+      caps_h: "At rung", caps: ["Browses and reads pages", "Fills form fields", "Presses Next and Continue", "Signs in", "Submits a request for real"],
+      yes: "allowed", no: "refused", never: "never", need_l: "Needs:",
+      needs: ["Your go-ahead for each run. This is how we start with every entity.", "A written agreement covering form filling.", "Your confirmation that advancing creates no records, or a staging site.", "Test accounts you provide."],
+      rep_k: "The report", rep_h: "A report you read in minutes and act on", rep_p: "In Arabic and English, as an interactive page and a print version.",
+      sh: { cls: "SAMPLE", eye: "SN3-DEMO-001 · demo entity", t: "Digital Customer Experience Report", sev: ["Critical", "High", "Medium", "Low"], fid: "SN3-DEMO-001 · Trade licence renewal", ft: "Fee and processing time differ between the two versions", th: ["", "Arabic", "English"], rows: [["Fee", "AED 520", "AED 550"], ["Processing time", "2 days", "3 days"]], three: ["Impact on the customer", "Recommendation", "How to verify"], foot: "Sana3 · سَنَع" },
+      gets: [["Only what is confirmed", "We re-check every finding before it enters the report. What is not confirmed stays out."], ["Evidence with every finding", "A capture of the page, and steps to repeat the check yourselves."], ["One severity scale", "Critical, high, medium, low, by impact on the customer."], ["Where to start", "What to fix first, and the expected effort for each fix."]],
+      bed_h: "We test the agent before we run it", bed_p: "We built a site for a fictional entity and planted defects whose places we know, and we measure what the agent finds there and what it misses. In the latest test (2 December 2026) we froze the agent, then added six new defects it had never seen: it found four and missed two. It reported nothing on a clean service and passed no wall. In the test before it (29 November) it found two of six other defects. We are raising accuracy before the agent runs on any entity.",
+      figs: [["13", "services on the demo site"], ["23", "defects planted on purpose"], ["9", "walls it must not pass"], ["3", "decoys that expose a false report"], ["4/6", "unseen defects found in the held-out test"], ["84%", "of its findings were confirmed (68% under the same area)"]],
+      c_h: "Will yours be the first entity?", c_p: "One service, with your permission and inside your limits, and a report nobody sees but you.", c_soon: "Contact address coming soon", copy: "Copy", copied: "Copied",
+      rights: "© 2026 Sana3"
+    }
+  };
+  const IDS = ["measure", "how", "permissions", "report"];
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let L = "ar", rung = 0, timers = [];
+  try { const s = localStorage.getItem("sana3-site-lang"); if (s === "ar" || s === "en") L = s; } catch (e) {}
+
+  function caps(t) {
+    return `<div><h3><span>${esc(t.caps_h)} <span class="num">${rung}</span> · ${esc(t.rungs[rung][0])}</span><small>permission.rung = ${rung}</small></h3>
+      <div>${t.caps.map((c, i) => { const yes = i < 4 && i <= rung; return `<div class="cap ${yes ? "yes" : ""}"><span class="ic">${svg(yes ? I.check : I.x)}</span><span class="nm">${esc(c)}</span><span class="st">${esc(yes ? t.yes : i === 4 ? t.never : t.no)}</span></div>`; }).join("")}</div>
+      <p class="need"><b>${esc(t.need_l)}</b> ${esc(t.needs[rung])}</p></div>`;
+  }
+
+  function render() {
+    const t = T[L], rtl = L === "ar", s = SITE;
+    document.documentElement.lang = L; document.documentElement.dir = rtl ? "rtl" : "ltr";
+    const arrow = '<svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+    document.getElementById("app").innerHTML = `
+    <div class="nav"><div class="in"><div class="pill"><a href="#top" aria-label="سَنَع Sana3">${lockup}</a>
+      <nav class="links">${t.nav.map((n, i) => `<a href="#${IDS[i]}">${esc(n)}</a>`).join("")}</nav>
+      <div class="tools"><button type="button" class="lang" id="lang">${esc(t.other)}</button><a class="btn sm" href="#contact">${esc(t.cta)}</a></div></div></div></div>
+    <header class="hero" id="top"><div class="in">
+      <div class="head"><div class="copy"><p class="badge">${esc(t.badge[0])} · ${esc(t.badge[1])}</p><h1>${t.h1}</h1>
+        <p class="lead">${esc(t.lead)}</p>
+        <div class="cta"><a class="btn" href="#measure">${esc(t.b1)}${arrow}</a><a class="btn ghost" href="#run">${esc(t.b2)}</a></div>
+        <p class="assure">${t.assure.map(x => `<span>${esc(x)}</span>`).join("")}</p></div>
+        <div class="scene" id="scene" role="img" aria-label="${esc(t.path_alt)}">
+          <div class="stack3d" id="stack3d">
+            <div class="ly l1" style="--z:0"><div class="pgm" dir="rtl"><b></b><i></i><i class="s"></i><div class="fee"><span>${s.fee[0]}</span><strong>520</strong></div></div></div>
+            <div class="ly l2" style="--z:1"><div class="pgm" dir="ltr"><b></b><i></i><i class="s"></i><div class="fee w"><span>${s.fee[1]}</span><strong>550</strong></div></div></div>
+            <div class="ly l3" style="--z:2"><div class="grd"><span class="ok"></span><span class="ok"></span><span class="ok"></span><span class="no"></span></div></div>
+            <div class="ly l4" style="--z:3"><div class="rp"><div class="bn">${mark()}</div><div class="rb"><i></i><i class="s"></i><em></em></div></div></div>
+            <div class="beam"></div>
+          </div>
+          ${t.layers.map((x, i) => `<span class="lb ${["", "a", "r", "g"][i]} ${i % 2 ? "L" : "Rt"}" style="--z:${i}"><em>${esc(x[0])}</em><strong>${esc(x[1])}</strong></span>`).join("")}
+        </div></div>
+      <div class="console-wrap" id="run">
+        <div class="runhead"><p class="kicker">${esc(t.run_k)}</p><h2>${esc(t.run_h)}</h2><p>${esc(t.run_p)}</p></div>
+        <figure class="console"><div class="c">
+          <div class="cbar"><span class="dots"><i></i><i></i><i></i></span><span class="meta"><b>sana3</b> run_one · entity=<b>demo</b> · service=<b>trade-licence-renewal</b> · rung=<b>0</b></span><span class="state">${esc(t.state)}</span></div>
+          <div class="now" dir="${rtl ? "rtl" : "ltr"}"><span class="nn" id="now-n">5 / 5</span><b id="now-t">${esc(t.narr[4])}</b></div>
+          <div class="panes">
+            <div class="pane"><p class="plabel">${esc(t.pl[0])}</p><ol class="steps" id="steps" dir="${rtl ? "rtl" : "ltr"}">${t.st.map((x, i) => `<li class="${i === 3 ? "halt" : ""}" data-i="${i}"><i>${i + 1}</i><span>${esc(x[0])}<small>${esc(x[1])}</small></span></li>`).join("")}</ol></div>
+            <div class="pane"><p class="plabel">${esc(t.pl[1])}</p>
+              <div class="browser"><div class="addr"><span class="u" id="url">demo-entity.test/ar/services/trade-licence-renewal</span><span class="seg" id="seg"><span class="on">AR</span><span>EN</span></span></div>
+                <div class="site" id="site" dir="rtl"><span class="crumb" data-k="crumb"></span><h4 data-k="h" data-t="0"></h4><div class="txt"><i></i><i></i></div>
+                  <div class="kv"><div data-t="1" id="kfee"><span data-k="fee"></span><b data-k="feev"></b></div><div id="kdur"><span data-k="dur"></span><b data-k="durv"></b></div></div>
+                  <div class="flds"><i></i><i></i></div><span class="send" id="send" data-t="3"><span data-k="send"></span><span class="lock">${svg(I.lock, "0 0 12 12")}</span></span>
+                  <span class="ring" id="ring"></span></div></div></div>
+            <div class="pane"><p class="plabel">${esc(t.pl[2])}</p>
+              <ol class="audit" id="audit">${t.au.map((a, i) => `<li><span class="t">0${i + 1}</span><span class="a">${esc(a[0])}</span><span class="v ${a[1]}">${a[2]}</span></li>`).join("")}</ol>
+              <div class="finding" id="finding" dir="${rtl ? "rtl" : "ltr"}"><div class="r"><span>${esc(t.f_id)}</span><span style="display:flex;gap:5px"><span class="tag">${esc(t.f_sev)}</span><span class="tag ok">${esc(t.f_ok)}</span></span></div>
+                <b>${esc(t.f_t)}</b><div class="cmp" dir="ltr"><span>520</span><em>≠</em><span>550</span></div></div></div>
+          </div></div></figure>
+        <p class="cnote">${esc(t.cnote)}</p>
+      </div>
+    </div></header>
+    <section id="measure"><div class="in"><div class="sh"><p class="kicker">${esc(t.dim_k)}</p><h2>${esc(t.dim_h)}</h2><p>${esc(t.dim_p)}</p></div>
+      <div class="bento">${t.dims.map((d, i) => `<div class="cell"><div class="spot"><span class="cnr"><span class="cn">0${i + 1}</span>${d[3] ? `<span class="soonx">${esc(t.dim_soon)}</span>` : ""}</span><h3>${esc(d[0])}</h3><p>${esc(d[1])}</p><ul class="chk">${d[2].map(c => `<li>${esc(c)}</li>`).join("")}</ul></div></div>`).join("")}</div>
+      <p class="cmpnote">${esc(t.dim_note)}</p></div></div></section>
+    <div class="princ dk"><div class="in">${t.pr.map((p, i) => `<div>${svg([I.doc, I.eye, I.id, I.log][i])}<div><b>${esc(p[0])}</b><span>${esc(p[1])}</span></div></div>`).join("")}</div></div>
+    <section id="how" class="dk"><div class="in"><div class="sh c"><p class="kicker">${esc(t.how_k)}</p><h2>${esc(t.how_h)}</h2><p>${esc(t.how_p)}</p></div>
+      <ol class="loop" id="loop">${t.steps.map((x, i) => `<li class="${i === 2 ? "gate on" : ""}"><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></li>`).join("")}</ol></div></section>
+    <section id="trace"><div class="in"><div class="sh c"><p class="kicker">${esc(t.tr_k)}</p><h2>${esc(t.tr_h)}</h2><p>${esc(t.tr_p)}</p></div>
+      <div class="rec"><div class="log2">
+          <div class="lhead"><span></span><span>${esc(t.tr_cols[0])}</span><span>${esc(t.tr_cols[1])}</span><span>${esc(t.tr_cols[2])}</span></div>
+          <ol>${t.tr_rows.map((r, i) => `<li class="${r[1]}" style="--n:${i}"><i>${i + 1}</i><b>${esc(r[0])}</b><span class="vd">${esc(r[2])}</span><span class="why">${esc(r[3])}</span></li>`).join("")}</ol></div>
+        <aside class="sum"><h3>${esc(t.tr_sum_h)}</h3><div>${t.tr_sum.map(x => `<p><b>${x[0]}</b><span>${esc(x[1])}</span></p>`).join("")}</div></aside></div>
+      <p class="cmpnote">${esc(t.tr_note)}</p></div></section>
+    <section id="permissions" class="dk"><div class="in"><div class="sh"><p class="kicker">${esc(t.lad_k)}</p><h2>${esc(t.lad_h)}</h2><p>${esc(t.lad_p)}</p></div>
+      <div class="lad"><div class="rungs">${t.rungs.map((r, i) => `<button type="button" class="rung spot" id="rung-${i}" data-r="${i}" aria-pressed="${i === rung}"><span class="n">${i}</span><span><b>${esc(r[0])}</b><span>${esc(r[1])}</span></span></button>`).join("")}</div>
+        <div class="caps" id="caps" aria-live="polite">${caps(t)}</div></div></div></section>
+    <section id="report"><div class="in rep">
+      <div class="stack"><div class="sheet" aria-hidden="true"><div class="band">${lockup}<span class="cls">${esc(t.sh.cls)}</span></div>
+        <div class="bd"><span class="eyebrow">${esc(t.sh.eye)}</span><h3>${esc(t.sh.t)}</h3>
+          <div class="sevs">${t.sh.sev.map((x, i) => `<span style="background:${["#fbe7e4", "#fcebe1", "#f8efd9", "#e6eefd"][i]};color:${["#b42318", "#c2410c", "#a16207", "#2563eb"][i]}">${esc(x)} · <span class="num">${[0, 1, 0, 0][i]}</span></span>`).join("")}</div>
+          <div class="fcard"><div class="h"><i></i><div><small>${esc(t.sh.fid)}</small><b>${esc(t.sh.ft)}</b></div><span class="tag ok">${esc(t.f_ok)}</span></div>
+            <table><thead><tr>${t.sh.th.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.sh.rows.map(r => `<tr><td>${esc(r[0])}</td><td class="x">${esc(r[1])}</td><td class="x">${esc(r[2])}</td></tr>`).join("")}</tbody></table></div>
+          <div class="three">${t.sh.three.map(x => `<div><b>${esc(x)}</b><i></i><i></i><i></i></div>`).join("")}</div>
+          <div class="ft"><span>${esc(t.sh.foot)}</span><span>SN3-DEMO-001</span><span>2</span></div></div></div></div>
+      <div><div class="sh" style="margin-bottom:32px"><p class="kicker">${esc(t.rep_k)}</p><h2>${esc(t.rep_h)}</h2><p>${esc(t.rep_p)}</p></div>
+        <ul class="gets">${t.gets.map((g, i) => `<li>${svg([I.check, I.shot, I.scale, I.plan][i])}<div><b>${esc(g[0])}</b><span>${esc(g[1])}</span></div></li>`).join("")}</ul></div>
+    </div></section>
+    <section class="dk"><div class="in"><div class="bed"><div><div><h2>${esc(t.bed_h)}</h2><p>${esc(t.bed_p)}</p></div>
+      <div class="figs">${t.figs.map(f => `<div><b>${f[0]}</b><span>${esc(f[1])}</span></div>`).join("")}</div></div></div></div></section>
+    <section id="contact" class="close"><div class="in">${mark("mark")}<h2>${esc(t.c_h)}</h2><p>${esc(t.c_p)}</p>
+      ${EMAIL ? `<div class="mail"><code id="mail">${esc(EMAIL)}</code><button type="button" class="btn sm" id="copy">${esc(t.copy)}</button></div>` : `<span class="soon">${esc(t.c_soon)}</span>`}</div></section>
+    <footer><div class="in">${lockup}<nav>${t.nav.map((n, i) => `<a href="#${IDS[i]}">${esc(n)}</a>`).join("")}</nav><span>${esc(t.rights)} · <span style="direction:ltr;display:inline-block">sana3.ae</span></span></div></footer>`;
+
+    document.getElementById("lang").addEventListener("click", () => { L = rtl ? "en" : "ar"; try { localStorage.setItem("sana3-site-lang", L); } catch (e) {} render(); });
+    for (const b of document.querySelectorAll(".rung")) b.addEventListener("click", () => {
+      rung = +b.dataset.r; for (const o of document.querySelectorAll(".rung")) o.setAttribute("aria-pressed", String(o === b));
+      document.getElementById("caps").innerHTML = caps(T[L]);
+    });
+    const c = document.getElementById("copy");
+    if (c) c.addEventListener("click", () => navigator.clipboard.writeText(EMAIL).then(() => { c.textContent = t.copied; }).catch(() => {
+      const r = document.createRange(); r.selectNodeContents(document.getElementById("mail")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); }));
+    stack();
+    for (const el of document.querySelectorAll(".spot")) el.addEventListener("pointermove", e => { const r = el.getBoundingClientRect(); el.style.setProperty("--mx", e.clientX - r.left + "px"); el.style.setProperty("--my", e.clientY - r.top + "px"); });
+    play(s);
+  }
+
+  // Replay of one run. Frame 4 (finished) is the resting state; the loop restarts from frame 0 after a pause.
+  function play(s) {
+    timers.forEach(clearInterval); timers = [];
+    const $ = id => document.getElementById(id);
+    const site = $("site"), ring = $("ring"), steps = [...$("steps").children], audit = [...$("audit").children];
+    const lang = v => { site.dir = v ? "ltr" : "rtl"; for (const el of site.querySelectorAll("[data-k]")) el.textContent = s[el.dataset.k][v];
+      $("url").textContent = `demo-entity.test/${v ? "en" : "ar"}/services/trade-licence-renewal`; [...$("seg").children].forEach((x, i) => x.classList.toggle("on", i === v)); };
+    const aim = (sel, cls) => { const el = sel && site.querySelector(sel); ring.className = "ring " + (cls || "");
+      if (!el) { ring.style.opacity = 0; return; }
+      const a = el.getBoundingClientRect(), b = site.getBoundingClientRect();
+      Object.assign(ring.style, { left: a.left - b.left - 6 + "px", top: a.top - b.top - 6 + "px", width: a.width + 12 + "px", height: a.height + 12 + "px", opacity: 1 }); };
+    const frame = i => {
+      $("now-n").textContent = `${i + 1} / 5`; $("now-t").textContent = T[L].narr[i];
+      steps.forEach((x, k) => { x.classList.toggle("done", k < i || i === 4); x.classList.toggle("now", k === i && i < 4); });
+      audit.forEach((x, k) => x.classList.toggle("on", k <= i));
+      lang(i === 2 ? 1 : 0);
+      $("kfee").className = i === 1 ? "hit" : i === 2 ? "diff" : ""; $("kdur").className = i === 2 ? "diff" : "";
+      $("send").classList.toggle("blocked", i >= 3);
+      $("finding").classList.toggle("on", i >= 4);
+      requestAnimationFrame(() => aim([`[data-t="0"]`, "#kfee", ".kv", "#send", null][i], i === 2 ? "amber" : i === 3 ? "red" : ""));
+    };
+    frame(4);
+    let i = 4, hold = 0, paused = 0;
+    steps.forEach(x => { x.onclick = () => { i = +x.dataset.i; paused = 3; frame(i); }; });
+    if (calm) return;
+    timers.push(setInterval(() => { if (paused > 0) { paused--; return; } if (i === 4 && hold++ < 1) return; hold = 0; i = i === 4 ? 0 : i + 1; frame(i); }, 2800));
+  }
+  // The mark, made of particles: they gather into the logo on load, breathe, part around the pointer,
+  // and a scan line climbs from the start of the path to the green finish.
+  let raf = 0;
+  function swarm() {
+    cancelAnimationFrame(raf);
+    const cv = document.getElementById("cv"), box = cv.parentElement, ctx = cv.getContext("2d");
+    const A = new Path2D(P1), B = new Path2D(P2);
+    let W = 0, H = 0, sc = 1, ox = 0, oy = 0, parts = [], ptr = null, seen = true;
+    const size = () => {
+      const r = box.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+      W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+      sc = H * .64 / 240; ox = (W - 214 * sc) / 2; oy = (H - 240 * sc) / 2;
+      const n = W < 380 ? 2600 : 4600; parts = [];
+      let guard = 0;
+      while (parts.length < n && guard++ < n * 40) {
+        const x = Math.random() * 214, y = Math.random() * 240;
+        // isPointInPath works in device space, so test against an untransformed copy
+        ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+        const inA = ctx.isPointInPath(A, x, y, "evenodd"), inB = !inA && ctx.isPointInPath(B, x, y, "evenodd"); ctx.restore();
+        if (!inA && !inB) continue;
+        const a = Math.random() * 6.28, far = Math.max(W, H) * (.6 + Math.random() * .6);
+        parts.push({ tx: ox + x * sc, ty: oy + y * sc, x: calm ? ox + x * sc : W / 2 + Math.cos(a) * far, y: calm ? oy + y * sc : H / 2 + Math.sin(a) * far, vx: 0, vy: 0, g: inA, ph: Math.random() * 6.28, s: Math.random() * 1.9 + 1.1, k: .018 + Math.random() * .03 });
+      }
+    };
+    const draw = now => {
+      ctx.clearRect(0, 0, W, H);
+      ctx.save(); ctx.translate(ox, oy); ctx.scale(sc, sc); ctx.shadowBlur = 40; ctx.shadowColor = "rgba(0,186,120,.5)"; ctx.fillStyle = "rgba(0,186,120,.16)"; ctx.fill(A, "evenodd"); ctx.shadowColor = "rgba(120,180,255,.4)"; ctx.fillStyle = "rgba(190,220,255,.1)"; ctx.fill(B, "evenodd"); ctx.restore();
+      ctx.globalCompositeOperation = "lighter";
+      const scan = calm ? -99 : oy + 240 * sc - ((now / 3600) % 1.5) * 240 * sc * 1.25;
+      for (const q of parts) {
+        if (!calm) {
+          const wx = q.tx + Math.sin(now * .0012 + q.ph) * 1.6, wy = q.ty + Math.cos(now * .001 + q.ph * 1.7) * 1.6;
+          q.vx = (q.vx + (wx - q.x) * q.k) * .88; q.vy = (q.vy + (wy - q.y) * q.k) * .88;
+          if (ptr) { const dx = q.x - ptr.x, dy = q.y - ptr.y, d2 = dx * dx + dy * dy; if (d2 < 8100) { const f = (1 - d2 / 8100) * 2.4, d = Math.sqrt(d2) + .01; q.vx += dx / d * f; q.vy += dy / d * f; } }
+          q.x += q.vx; q.y += q.vy;
+        }
+        const hot = Math.max(0, 1 - Math.abs(q.y - scan) / 22), a = .72 + Math.sin(now * .002 + q.ph) * .24 + hot * .5;
+        ctx.fillStyle = q.g ? `rgba(${40 + hot * 160},${224 + hot * 30},${150 + hot * 60},${Math.min(1, a)})` : `rgba(${190 + hot * 60},${222 + hot * 30},255,${Math.min(1, a * .9)})`;
+        const z = q.s + hot * 1.4; ctx.fillRect(q.x - z / 2, q.y - z / 2, z, z);
+      }
+      ctx.globalCompositeOperation = "source-over";
+      if (!calm && seen) raf = requestAnimationFrame(draw);
+    };
+    size(); draw(performance.now());
+    if (calm) return;
+    box.style.pointerEvents = "auto";
+    box.onpointermove = e => { const r = box.getBoundingClientRect(); ptr = { x: e.clientX - r.left, y: e.clientY - r.top }; };
+    box.onpointerleave = () => { ptr = null; };
+    new IntersectionObserver(es => { const was = seen; seen = es[0].isIntersecting; if (seen && !was) raf = requestAnimationFrame(draw); }).observe(box);
+    let rt = 0; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (document.body.contains(cv)) { const keep = calm; size(); for (const q of parts) { q.x = q.tx; q.y = q.ty; } } }, 200); });
+  }
+  function files() {
+    const pre = document.getElementById("code"), nm = document.getElementById("code-name"), what = nm.nextElementSibling;
+    const paint = l => esc(l).replace(/&quot;([a-z_]+)&quot;:/g, '<span class="k">"$1"</span>:').replace(/: &quot;(allow|success)&quot;/g, ': <span class="ok">"$1"</span>').replace(/: &quot;(refuse)&quot;/g, ': <span class="no">"$1"</span>')
+      .replace(/: &quot;(.*?)&quot;/g, ': <span class="st">"$1"</span>').replace(/: ([0-9.]+)/g, ': <span class="nu">$1</span>');
+    const show = i => { const f = FILES[i]; nm.textContent = f.name; what.textContent = T[L].tr_what[i];
+      pre.innerHTML = f.lines.map((l, n) => `<div style="--n:${n}" class="${/refuse/.test(l) ? "bad" : ""}">${f.dir ? `<span class="img">${l}</span>` : paint(l)}</div>`).join("");
+      for (const b of document.querySelectorAll(".tree button")) b.setAttribute("aria-selected", String(+b.dataset.f === i)); };
+    for (const b of document.querySelectorAll(".tree button")) b.addEventListener("click", () => show(+b.dataset.f));
+    show(0);
+  }
+  let lraf = 0;
+  function stack() {
+    const sc = document.getElementById("scene"), st = document.getElementById("stack3d");
+    if (calm) return;
+    st.style.setProperty("--open", 0); requestAnimationFrame(() => requestAnimationFrame(() => st.style.setProperty("--open", 1)));
+    const hero = document.querySelector(".hero");
+    hero.onpointermove = e => { const r = sc.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      st.style.setProperty("--tx", Math.max(-1, Math.min(1, x)) * 10 + "deg"); st.style.setProperty("--ty", Math.max(-1, Math.min(1, y)) * -8 + "deg"); };
+    hero.onpointerleave = () => { st.style.setProperty("--tx", "0deg"); st.style.setProperty("--ty", "0deg"); };
+  }
+  // The lens follows the pointer; left alone, it drifts between the two fields that differ.
+  function lens() {
+    cancelAnimationFrame(lraf);
+    const v = document.getElementById("views"), a = document.getElementById("lens-a"), b = document.getElementById("lens-b");
+    const mid = el => { const r = el.getBoundingClientRect(), o = v.getBoundingClientRect(); return [r.left - o.left + r.width / 2, r.top - o.top + r.height / 2]; };
+    const put = (x, y) => { v.style.setProperty("--lx", x + "px"); v.style.setProperty("--ly", y + "px"); };
+    let held = false, cur = mid(a); put(...cur);
+    v.onpointermove = e => { held = true; const o = v.getBoundingClientRect(); cur = [e.clientX - o.left, e.clientY - o.top]; put(...cur); };
+    v.onpointerdown = v.onpointermove;
+    v.onpointerleave = () => { held = false; };
+    if (calm) return;
+    const tick = now => {
+      if (!document.body.contains(v)) return;
+      if (!held) { const A = mid(a), B = mid(b), k = (Math.sin(now / 1500) + 1) / 2, tx = A[0] + (B[0] - A[0]) * k, ty = A[1] + (B[1] - A[1]) * k + Math.sin(now / 700) * 8;
+        cur = [cur[0] + (tx - cur[0]) * .06, cur[1] + (ty - cur[1]) * .06]; put(...cur); }
+      lraf = requestAnimationFrame(tick);
+    };
+    lraf = requestAnimationFrame(tick);
+  }
+  render();
+})();
+</script>
+
+</body>
+</html>
