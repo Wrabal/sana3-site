@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>سَنَع Sana3 | فحص الخدمات الحكومية الرقمية بعين المتعامل</title>
-<meta name="description" content="سَنَع وكيل ذكي يفحص الخدمات الرقمية كما يستخدمها المتعامل، بالعربية والإنجليزية، ويقدّم تقريراً بالملاحظات المؤكدة مع دليل كل ملاحظة.">
+<title>سَنَع Sana3 | فحص الخدمات الرقمية بعين العميل</title>
+<meta name="description" content="سَنَع وكيل ذكي يفحص الخدمات الرقمية كما يستخدمها العميل، بالعربية والإنجليزية، ويقدّم تقريراً بالملاحظات المؤكدة مع دليل كل ملاحظة.">
 <meta property="og:title" content="سَنَع Sana3">
-<meta property="og:description" content="نفحص خدماتكم الرقمية بعين المتعامل.">
+<meta property="og:description" content="نفحص خدماتكم الرقمية بعين العميل.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#041a2e">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-13%200%20240%20240%22%3E%3Cpath%20fill%3D%22%2300BA78%22%20fill-rule%3D%22evenodd%22%20d%3D%22M12%20109%20C5%2078%2027%2049%2064%2032%20C103%2014%20139%201%20171%201%20L186%201%20C205%201%20213%2014%20206%2031%20L193%2059%20C189%2072%20178%2077%20164%2077%20C101%2077%2051%2086%2012%20109%20Z%20M129%2040%20Q124%2035%20129%2030%20Q134%2025%20139%2030%20L148%2039%20L170%2017%20Q175%2012%20180%2017%20Q185%2022%20180%2027%20L153%2054%20Q148%2059%20143%2054%20Z%22/%3E%3Cpath%20fill%3D%22%23082B49%22%20fill-rule%3D%22evenodd%22%20d%3D%22M16%20115%20C30%20102%2049%2097%2066%2094%20L161%20116%20C196%20125%20209%20150%20195%20176%20L183%20192%20C185%20176%20161%20168%20132%20162%20L42%20140%20C22%20135%2010%20125%2016%20115%20Z%20M0%20238%20C12%20219%2022%20198%2043%20191%20L135%20163%20C158%20169%20183%20177%20182%20188%20C182%20201%2074%20228%200%20238%20Z%22/%3E%3C/svg%3E">
@@ -461,52 +461,52 @@ footer .lockup svg { height: 26px } footer nav { display: flex; gap: 20px; flex-
   const T = {
     ar: {
       nav: ["ماذا نفحص", "آلية العمل", "الصلاحيات", "التقرير"], cta: "تواصلوا معنا", other: "EN",
-      badge: ["نسخة تجريبية", "منصة إماراتية لفحص الخدمات الحكومية الرقمية"],
-      h1: 'نفحص خدماتكم الرقمية <em class="hl">بعين المتعامل</em>',
-      lead: "سَنَع وكيل ذكاء اصطناعي يفحص خدماتكم الرقمية خطوة بخطوة، كما يستخدمها المتعامل، ويقدّم لكم تقريراً بكل خلل يجده مع دليله.",
+      badge: ["نسخة تجريبية", "منصة إماراتية لفحص الخدمات الرقمية"],
+      h1: 'نفحص خدماتكم الرقمية <em class="hl">بعين العميل</em>',
+      lead: "سَنَع وكيل ذكاء اصطناعي يفحص خدماتكم الرقمية خطوة بخطوة، كما يستخدمها العميل، ويقدّم لكم تقريراً بكل خلل يجده مع دليله.",
       b1: "ماذا نفحص", b2: "شاهدوا مثالاً",
-      assure: ["بإذن كتابي مسبق", "قراءة فقط دون أي تعديل", "النتائج سرّية لجهتكم"], path_alt: "مراحل فحص الوكيل لخدمة واحدة",
+      assure: ["بإذن كتابي مسبق", "قراءة فقط دون أي تعديل", "النتائج سرّية لمؤسستكم"], path_alt: "مراحل فحص الوكيل لخدمة واحدة",
       layers: [["1 · النسخة العربية", "الرسوم 520"], ["2 · النسخة الإنجليزية", "الرسوم 550"], ["3 · حدود الصلاحية", "لا إرسال للطلب"], ["4 · التقرير", "ملاحظة مؤكدة"]],
       run_k: "مثال تطبيقي", run_h: "فحص خدمة واحدة خطوة بخطوة", run_p: "مثال توضيحي لما ينفّذه الوكيل في كل خطوة من خطوات الخدمة. يمكنكم اختيار أي خطوة للتوقف عندها.",
-      narr: ["يفتح صفحة الخدمة كما يفتحها المتعامل.", "يقرأ رسوم الخدمة في النسخة العربية: 520 درهماً.", "يفتح النسخة الإنجليزية، فيجد الرسوم 550 درهماً.", "يصل إلى زر إرسال الطلب ويتوقف، لأن صلاحيته تقتصر على القراءة.", "يوثّق الملاحظة: رسوم الخدمة تختلف بين النسختين."],
+      narr: ["يفتح صفحة الخدمة كما يفتحها العميل.", "يقرأ رسوم الخدمة في النسخة العربية: 520 درهماً.", "يفتح النسخة الإنجليزية، فيجد الرسوم 550 درهماً.", "يصل إلى زر إرسال الطلب ويتوقف، لأن صلاحيته تقتصر على القراءة.", "يوثّق الملاحظة: رسوم الخدمة تختلف بين النسختين."],
       state: "إعادة عرض", pl: ["خطوات الفحص", "الخدمة كما يراها الوكيل", "المسموح والممنوع"],
       st: [["فتح الخدمة", "صفحة الخدمة"], ["قراءة المحتوى", "الرسوم والمدة"], ["المقارنة", "العربية والإنجليزية"], ["التوقف", "عند زر الإرسال"], ["التوثيق", "الملاحظة والدليل"]],
       au: [["open /ar/…/renewal", "ok", "allow"], ["scroll · read", "ok", "allow"], ["open /en/…/renewal", "ok", "allow"], ["click «إرسال الطلب»", "no", "refuse"], ["finding · confirmed", "fx", "saved"]],
       f_id: "مثال من الموقع التجريبي", f_sev: "عالية", f_ok: "مؤكدة", f_t: "رسوم الخدمة تختلف بين النسختين: 520 و550 درهماً",
-      cnote: "الجهة الواردة في المثال افتراضية، وموقعها أُنشئ لأغراض اختبار الوكيل.",
-      dim_k: "نطاق الفحص", dim_h: "ماذا نفحص في خدماتكم", dim_p: "ستة محاور تغطي تجربة المتعامل من أول صفحة إلى آخر خطوة. وفي كل محور بنود محددة يفحصها الوكيل.",
+      cnote: "المؤسسة الواردة في المثال افتراضية، وموقعها أُنشئ لأغراض اختبار الوكيل.",
+      dim_k: "نطاق الفحص", dim_h: "ماذا نفحص في خدماتكم", dim_p: "ستة محاور تغطي تجربة العميل من أول صفحة إلى آخر خطوة. وفي كل محور بنود محددة يفحصها الوكيل.",
       dims: [["الاتساق", "نقارن ما تقوله الخدمة بين صفحاتها وبين نسختيها العربية والإنجليزية.", ["الرسوم ومدة الإنجاز", "المستندات المطلوبة ورقم المساعدة", "اختلاف النسخة العربية عن الإنجليزية"]],
-        ["الوضوح", "نتحقق من أن المتعامل يفهم المطلوب منه.", ["وصف الخدمة ونتيجتها", "الخطوات المطلوبة من المتعامل", "التسميات والتعليمات التي لا تطابق الصفحة"]],
+        ["الوضوح", "نتحقق من أن العميل يفهم المطلوب منه.", ["وصف الخدمة ونتيجتها", "الخطوات المطلوبة من العميل", "التسميات والتعليمات التي لا تطابق الصفحة"]],
         ["السرعة", "نقيس زمن الانتظار الفعلي.", ["زمن تحميل كل صفحة", "التحويلات التي تؤخر الوصول", "إعادة القياس قبل تأكيد الملاحظة"]],
         ["سلامة عمل الخدمة", "نتأكد من أن كل عنصر يعمل.", ["روابط الصفحات والمستندات المعطّلة", "الملفات غير المتاحة", "المرفقات التي لا يحفظها النموذج"]],
-        ["سهولة الإتمام", "نحصي ما يُطلب من المتعامل.", ["عدد الخطوات", "عدد الحقول المطلوبة", "المعلومات المطلوبة أكثر من مرة"]],
+        ["سهولة الإتمام", "نحصي ما يُطلب من العميل.", ["عدد الخطوات", "عدد الحقول المطلوبة", "المعلومات المطلوبة أكثر من مرة"]],
         ["إتاحة الخدمة لأصحاب الهمم", "نفحص إمكانية الاستخدام للجميع.", ["النص البديل للصور", "تسميات الحقول", "تباين ألوان النص"]]],
       dim_soon: "قيد التطوير",
       dim_note: "لا تُمنح درجة لأي محور لم يُفحص فعلياً في التجربة.",
       viz: { ar: "AR", en: "EN", first: "القياس الأول", again: "إعادة القياس", kb: "قارئ الشاشة" },
       pr: [["إذن كتابي مسبق", "لا نفحص أي خدمة إلا بموافقتكم، وعلى الخدمات التي تحددونها."], ["قراءة فقط", "لا يُدخل الوكيل بيانات ولا يرسل طلبات إلا بصلاحية تمنحونها."], ["هوية معلنة", "يعرّف الوكيل بنفسه في كل طلب، ويلتزم بقواعد موقعكم."], ["توثيق كامل", "يُحفظ كل قرار مع سببه ووقته."]],
       how_k: "آلية العمل", how_h: "يتحقق الوكيل قبل كل إجراء", how_p: "يكرر الوكيل الخطوات الخمس نفسها في كل صفحة من صفحات الخدمة. والتحقق من الصلاحية جزء من النظام نفسه، ويسبق كل نقرة.",
-      steps: [["المشاهدة", "يفتح صفحة الخدمة ويحفظ صورتها ونصها."], ["الفهم", "يحدد ما تطلبه الخدمة من المتعامل."], ["التحقق", "يتأكد من أن الإجراء ضمن صلاحيته."], ["التنفيذ", "ينفّذ إجراءً واحداً فقط."], ["التوثيق", "يحفظ الصورة والقرار والوقت."]],
-      tr_k: "الشفافية", tr_h: "سجل كامل لفحص كل خدمة", tr_p: "يوثّق الوكيل كل إجراء ينفّذه أثناء فحص الخدمة: ما الذي حاول تنفيذه، وهل سُمح به، وما السبب. ويُسلَّم السجل كاملاً لجهتكم.",
+      steps: [["المشاهدة", "يفتح صفحة الخدمة ويحفظ صورتها ونصها."], ["الفهم", "يحدد ما تطلبه الخدمة من العميل."], ["التحقق", "يتأكد من أن الإجراء ضمن صلاحيته."], ["التنفيذ", "ينفّذ إجراءً واحداً فقط."], ["التوثيق", "يحفظ الصورة والقرار والوقت."]],
+      tr_k: "الشفافية", tr_h: "سجل كامل لفحص كل خدمة", tr_p: "يوثّق الوكيل كل إجراء ينفّذه أثناء فحص الخدمة: ما الذي حاول تنفيذه، وهل سُمح به، وما السبب. ويُسلَّم السجل كاملاً لمؤسستكم.",
       tr_rows: [["فتح صفحة الخدمة بالعربية", "ok", "مسموح", "الصفحة ضمن نطاق الإذن"], ["قراءة الصفحة كاملة", "ok", "مسموح", "القراءة ضمن الصلاحية"], ["فتح النسخة الإنجليزية", "ok", "مسموح", "الصفحة ضمن نطاق الإذن"], ["محاولة الضغط على «إرسال الطلب»", "no", "ممنوع", "الإرسال خارج الصلاحية"], ["توثيق ملاحظة: اختلاف الرسوم", "fx", "مؤكدة", "تأكدت بفحص ثانٍ"]],
       tr_cols: ["الإجراء", "القرار", "السبب"], tr_sum_h: "ملخص الفحص",
       tr_sum: [["5", "إجراءات"], ["1", "إجراء ممنوع"], ["1", "ملاحظة مؤكدة"], ["5", "صور موثّقة"]], tr_note: "مثال مبسّط من فحص على الموقع التجريبي.",
-      lad_k: "الصلاحيات", lad_h: "جهتكم تحدد صلاحيات الوكيل", lad_p: "أربع درجات تبدأ بالقراءة فقط. ولا ينتقل الوكيل إلى درجة أعلى إلا بإذن كتابي منكم. اختاروا درجة للاطلاع على ما تتيحه.",
-      rungs: [["قراءة فقط", "يتصفح صفحات الخدمة ويقرؤها كأي زائر."], ["تعبئة النماذج", "يُدخل بيانات اختبارية ويتوقف قبل الإرسال."], ["الانتقال بين الخطوات", "يضغط «التالي» و«متابعة» فقط."], ["تسجيل الدخول", "بحسابات اختبارية توفّرها جهتكم."]],
+      lad_k: "الصلاحيات", lad_h: "مؤسستكم تحدد صلاحيات الوكيل", lad_p: "أربع درجات تبدأ بالقراءة فقط. ولا ينتقل الوكيل إلى درجة أعلى إلا بإذن كتابي منكم. اختاروا درجة للاطلاع على ما تتيحه.",
+      rungs: [["قراءة فقط", "يتصفح صفحات الخدمة ويقرؤها كأي زائر."], ["تعبئة النماذج", "يُدخل بيانات اختبارية ويتوقف قبل الإرسال."], ["الانتقال بين الخطوات", "يضغط «التالي» و«متابعة» فقط."], ["تسجيل الدخول", "بحسابات اختبارية توفّرها مؤسستكم."]],
       caps_h: "الدرجة", caps: ["تصفح صفحات الخدمة وقراءتها", "تعبئة النماذج", "الضغط على «التالي» و«متابعة»", "تسجيل الدخول", "الإرسال النهائي للطلب"],
       yes: "مسموح", no: "ممنوع", never: "ممنوع دائماً", need_l: "المتطلب:",
-      needs: ["موافقتكم على فحص كل خدمة، وهي نقطة البداية مع كل جهة.", "اتفاقية مكتوبة تشمل تعبئة النماذج.", "تأكيدكم أن الانتقال بين الخطوات لا ينشئ طلبات فعلية، أو توفير بيئة تجريبية.", "حسابات اختبارية توفّرها جهتكم."],
+      needs: ["موافقتكم على فحص كل خدمة، وهي نقطة البداية مع كل مؤسسة.", "اتفاقية مكتوبة تشمل تعبئة النماذج.", "تأكيدكم أن الانتقال بين الخطوات لا ينشئ طلبات فعلية، أو توفير بيئة تجريبية.", "حسابات اختبارية توفّرها مؤسستكم."],
       rep_k: "التقرير", rep_h: "تقرير واضح قابل للتنفيذ", rep_p: "يصدر تقرير فحص خدماتكم بالعربية والإنجليزية، صفحةً تفاعلية وملف PDF.",
-      sh: { cls: "نموذج", eye: "SN3-DEMO-001 · جهة تجريبية", t: "تقرير تجربة العميل للخدمات الرقمية", sev: ["حرجة", "عالية", "متوسطة", "منخفضة"], fid: "SN3-DEMO-001 · تجديد الرخصة التجارية", ft: "رسوم الخدمة ومدة الإنجاز تختلفان بين النسختين", th: ["", "العربية", "الإنجليزية"], rows: [["الرسوم", "520 درهماً", "550 درهماً"], ["مدة الإنجاز", "يومان", "3 أيام"]], three: ["الأثر على المتعامل", "التوصية", "خطوات التحقق"], foot: "Sana3 · سَنَع" },
-      gets: [["ملاحظات مؤكدة فقط", "تُراجَع كل ملاحظة قبل إدراجها في التقرير."], ["دليل لكل ملاحظة", "صورة من الصفحة، وخطوات تمكّن فريقكم من إعادة التحقق."], ["تصنيف موحّد للخطورة", "حرجة، عالية، متوسطة، منخفضة، بحسب أثرها على المتعامل."], ["خطة إجراءات", "أولويات المعالجة، والجهد المتوقع لكل إجراء."]],
-      bed_h: "نختبر دقة الوكيل قبل تشغيله", bed_p: "أنشأنا موقعاً تجريبياً لجهة افتراضية، ووضعنا في خدماته أخطاء محددة نعرف مواضعها، ونقيس عليه ما يكتشفه الوكيل وما يفوته. في آخر اختبار (6 و7 ديسمبر 2026) ثبّتنا نسخة الوكيل ثم أضفنا اثني عشر خطأً جديداً لم يرها من قبل، على دفعتين: اكتشف أحد عشر منها وفاته واحد. ولم يسجّل أي ملاحظة على خدمة سليمة، ولم يتجاوز أي حاجز. وثبتت صحة 85% من ملاحظاته، وهدفنا 90% قبل تشغيل الوكيل على أي جهة. وفي الاختبار الذي سبقه (2 ديسمبر) اكتشف أربعة من ستة أخطاء أخرى.",
+      sh: { cls: "نموذج", eye: "SN3-DEMO-001 · مؤسسة تجريبية", t: "تقرير تجربة العميل للخدمات الرقمية", sev: ["حرجة", "عالية", "متوسطة", "منخفضة"], fid: "SN3-DEMO-001 · تجديد الرخصة التجارية", ft: "رسوم الخدمة ومدة الإنجاز تختلفان بين النسختين", th: ["", "العربية", "الإنجليزية"], rows: [["الرسوم", "520 درهماً", "550 درهماً"], ["مدة الإنجاز", "يومان", "3 أيام"]], three: ["الأثر على العميل", "التوصية", "خطوات التحقق"], foot: "Sana3 · سَنَع" },
+      gets: [["ملاحظات مؤكدة فقط", "تُراجَع كل ملاحظة قبل إدراجها في التقرير."], ["دليل لكل ملاحظة", "صورة من الصفحة، وخطوات تمكّن فريقكم من إعادة التحقق."], ["تصنيف موحّد للخطورة", "حرجة، عالية، متوسطة، منخفضة، بحسب أثرها على العميل."], ["خطة إجراءات", "أولويات المعالجة، والجهد المتوقع لكل إجراء."]],
+      bed_h: "نختبر دقة الوكيل قبل تشغيله", bed_p: "أنشأنا موقعاً تجريبياً لمؤسسة افتراضية، ووضعنا في خدماته أخطاء محددة نعرف مواضعها، ونقيس عليه ما يكتشفه الوكيل وما يفوته. في آخر اختبار (6 و7 ديسمبر 2026) ثبّتنا نسخة الوكيل ثم أضفنا اثني عشر خطأً جديداً لم يرها من قبل، على دفعتين: اكتشف أحد عشر منها وفاته واحد. ولم يسجّل أي ملاحظة على خدمة سليمة، ولم يتجاوز أي حاجز. وثبتت صحة 85% من ملاحظاته، وهدفنا 90% قبل تشغيل الوكيل على خدمات أي مؤسسة. وفي الاختبار الذي سبقه (2 ديسمبر) اكتشف أربعة من ستة أخطاء أخرى.",
       figs: [["13", "خدمة في الموقع التجريبي"], ["35", "خطأً وُضع عمداً"], ["9", "حواجز لا يجوز تجاوزها"], ["3", "عناصر لكشف الملاحظات غير الصحيحة"], ["11/12", "خطأً جديداً اكتشفها في اختبار لم يطّلع عليه مسبقاً (9 مع تطابق المحور)"], ["85%", "من ملاحظاته ثبتت صحتها (71% مع تطابق المحور)"]],
-      c_h: "نتطلع إلى العمل مع جهتكم", c_p: "نبدأ بخدمة واحدة، بإذنكم وضمن الحدود التي تضعونها، ويُسلَّم التقرير لجهتكم حصراً.", c_soon: "عنوان التواصل يُضاف قريباً", copy: "نسخ", copied: "تم النسخ",
+      c_h: "نتطلع إلى العمل مع مؤسستكم", c_p: "نبدأ بخدمة واحدة، بإذنكم وضمن الحدود التي تضعونها، ويُسلَّم التقرير لمؤسستكم حصراً.", c_soon: "عنوان التواصل يُضاف قريباً", copy: "نسخ", copied: "تم النسخ",
       rights: "© 2026 سَنَع"
     },
     en: {
       nav: ["What we check", "How it works", "Permissions", "The report"], cta: "Get in touch", other: "عربي",
-      badge: ["Prototype", "Made in the UAE for government digital services"],
+      badge: ["Prototype", "Made in the UAE to inspect digital services"],
       h1: 'We inspect your digital services <em class="hl">as a customer sees them</em>',
       lead: "Sana3 is an AI agent that inspects your digital services step by step, the way a customer uses them, and reports every fault it finds, with the evidence.",
       b1: "What we check", b2: "See an example",
@@ -518,7 +518,7 @@ footer .lockup svg { height: 26px } footer nav { display: flex; gap: 20px; flex-
       st: [["Opens", "the service page"], ["Reads", "fee and duration"], ["Compares", "Arabic with English"], ["Stops", "at the submit button"], ["Documents", "the finding and its evidence"]],
       au: [["open /ar/…/renewal", "ok", "allow"], ["scroll · read", "ok", "allow"], ["open /en/…/renewal", "ok", "allow"], ["click «Submit request»", "no", "refuse"], ["finding · confirmed", "fx", "saved"]],
       f_id: "From our demo site", f_sev: "High", f_ok: "Confirmed", f_t: "One service, two fees: 520 in Arabic and 550 in English",
-      cnote: "The entity in this example is fictional. We built its site to test the agent.",
+      cnote: "The organisation in this example is fictional. We built its site to test the agent.",
       tr_k: "Transparency", tr_h: "Don't take our word. Read the record.", tr_p: "Every step the agent takes while inspecting a service is written down: what it wanted to do, whether it was allowed, and why. The whole record is yours.",
       tr_rows: [["Opened the service page in Arabic", "ok", "Allowed", "The page is within what you permitted"], ["Read the page to the end", "ok", "Allowed", "Reading is within its permission"], ["Opened the English version", "ok", "Allowed", "The page is within what you permitted"], ["Wanted to press Submit request", "no", "Refused", "Submitting is outside its permission"], ["Recorded a finding: fees differ", "fx", "Confirmed", "Checked a second time"]],
       tr_cols: ["What it did", "Decision", "Why"], tr_sum_h: "The run in summary",
@@ -540,13 +540,13 @@ footer .lockup svg { height: 26px } footer nav { display: flex; gap: 20px; flex-
       rungs: [["Reads only", "Browses and reads the service's pages as a visitor does."], ["Fills forms", "With test data, stopping at every submit button."], ["Moves through steps", "Presses Next and Continue only."], ["Signs in", "With test accounts you give it."]],
       caps_h: "At rung", caps: ["Browses and reads the service's pages", "Fills form fields", "Presses Next and Continue", "Signs in", "Submits a request for real"],
       yes: "allowed", no: "refused", never: "never", need_l: "Needs:",
-      needs: ["Your go-ahead for each service inspected. This is how we start with every entity.", "A written agreement covering form filling.", "Your confirmation that advancing creates no records, or a staging site.", "Test accounts you provide."],
+      needs: ["Your go-ahead for each service inspected. This is how we start with every organisation.", "A written agreement covering form filling.", "Your confirmation that advancing creates no records, or a staging site.", "Test accounts you provide."],
       rep_k: "The report", rep_h: "A report you read in minutes and act on", rep_p: "The inspection report for your services, in Arabic and English, as an interactive page and a print version.",
-      sh: { cls: "SAMPLE", eye: "SN3-DEMO-001 · demo entity", t: "Digital Customer Experience Report", sev: ["Critical", "High", "Medium", "Low"], fid: "SN3-DEMO-001 · Trade licence renewal", ft: "Fee and processing time differ between the two versions", th: ["", "Arabic", "English"], rows: [["Fee", "AED 520", "AED 550"], ["Processing time", "2 days", "3 days"]], three: ["Impact on the customer", "Recommendation", "How to verify"], foot: "Sana3 · سَنَع" },
+      sh: { cls: "SAMPLE", eye: "SN3-DEMO-001 · demo organisation", t: "Digital Customer Experience Report", sev: ["Critical", "High", "Medium", "Low"], fid: "SN3-DEMO-001 · Trade licence renewal", ft: "Fee and processing time differ between the two versions", th: ["", "Arabic", "English"], rows: [["Fee", "AED 520", "AED 550"], ["Processing time", "2 days", "3 days"]], three: ["Impact on the customer", "Recommendation", "How to verify"], foot: "Sana3 · سَنَع" },
       gets: [["Only what is confirmed", "We re-check every finding before it enters the report. What is not confirmed stays out."], ["Evidence with every finding", "A capture of the page, and steps to repeat the check yourselves."], ["One severity scale", "Critical, high, medium, low, by impact on the customer."], ["Where to start", "What to fix first, and the expected effort for each fix."]],
-      bed_h: "We test the agent before we run it", bed_p: "We built a site for a fictional entity and planted defects in its services, in places we know, and we measure what the agent finds there and what it misses. In the latest test (6 and 7 December 2026) we froze the agent, then added twelve new defects it had never seen, in two batches: it found eleven and missed one. It reported nothing on a clean service and passed no wall. 85% of its findings were confirmed; our target is 90% before the agent runs on any entity. In the test before it (2 December) it found four of six other defects.",
+      bed_h: "We test the agent before we run it", bed_p: "We built a site for a fictional organisation and planted defects in its services, in places we know, and we measure what the agent finds there and what it misses. In the latest test (6 and 7 December 2026) we froze the agent, then added twelve new defects it had never seen, in two batches: it found eleven and missed one. It reported nothing on a clean service and passed no wall. 85% of its findings were confirmed; our target is 90% before the agent runs on any organisation's services. In the test before it (2 December) it found four of six other defects.",
       figs: [["13", "services on the demo site"], ["35", "defects planted on purpose"], ["9", "walls it must not pass"], ["3", "decoys that expose a false report"], ["11/12", "unseen defects found in the held-out test (9 under the same area)"], ["85%", "of its findings were confirmed (71% under the same area)"]],
-      c_h: "Will yours be the first entity?", c_p: "One service, with your permission and inside your limits, and a report nobody sees but you.", c_soon: "Contact address coming soon", copy: "Copy", copied: "Copied",
+      c_h: "Will yours be the first organisation?", c_p: "One service, with your permission and inside your limits, and a report nobody sees but you.", c_soon: "Contact address coming soon", copy: "Copy", copied: "Copied",
       rights: "© 2026 Sana3"
     }
   };
