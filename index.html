@@ -139,6 +139,9 @@ h1, h2 { font-weight: 800 } h3 { font-weight: 700 }
 html[lang="ar"] h2 { font-weight: 800 }
 .hero h1 em { font-style: normal }
 html[lang="en"] .hero h1 { font-size: clamp(2.1rem, 4.5vw, 3.5rem); max-width: 15ch }
+/* Narrow phones: the English headline's green line was wider than the screen below 390 px. */
+@media (max-width: 389px) { html[lang="en"] .hero h1 { font-size: 1.85rem } }
+@media (max-width: 345px) { html[lang="en"] .hero h1 .hl { white-space: normal } }
 html[lang="ar"] .finding .r { font-family: var(--f); font-size: .7rem }
 .hero .lead { color: var(--muted); font-size: clamp(1.02rem, 1.45vw, 1.14rem); max-width: 52ch }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px }
