@@ -555,6 +555,8 @@ footer .lockup svg { height: 26px } footer nav { display: flex; gap: 20px; flex-
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let L = "ar", rung = 0, timers = [];
   try { const s = localStorage.getItem("sana3-site-lang"); if (s === "ar" || s === "en") L = s; } catch (e) {}
+  // An address can ask for a language: /?lang=en opens the page in English, /?lang=ar in Arabic.
+  try { const q = new URLSearchParams(location.search).get("lang"); if (q === "ar" || q === "en") L = q; } catch (e) {}
 
   function caps(t) {
     return `<div><h3><span>${esc(t.caps_h)} <span class="num">${rung}</span> · ${esc(t.rungs[rung][0])}</span><small>permission.rung = ${rung}</small></h3>
@@ -565,6 +567,7 @@ footer .lockup svg { height: 26px } footer nav { display: flex; gap: 20px; flex-
   function render() {
     const t = T[L], rtl = L === "ar", s = SITE;
     document.documentElement.lang = L; document.documentElement.dir = rtl ? "rtl" : "ltr";
+    document.title = rtl ? "سَنَع Sana3 | فحص الخدمات الرقمية بعين المتعامل" : "Sana3 | Digital services, inspected as a customer sees them";
     const arrow = '<svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
     document.getElementById("app").innerHTML = `
     <div class="nav"><div class="in"><div class="pill"><a href="#top" aria-label="سَنَع Sana3">${lockup}</a>
@@ -638,7 +641,13 @@ footer .lockup svg { height: 26px } footer nav { display: flex; gap: 20px; flex-
       ${EMAIL ? `<div class="mail"><code id="mail">${esc(EMAIL)}</code><button type="button" class="btn sm" id="copy">${esc(t.copy)}</button></div>` : `<span class="soon">${esc(t.c_soon)}</span>`}</div></section>
     <footer><div class="in">${lockup}<nav>${t.nav.map((n, i) => `<a href="#${IDS[i]}">${esc(n)}</a>`).join("")}</nav><span>${esc(t.rights)} · <span style="direction:ltr;display:inline-block">sana3.ae</span></span></div></footer>`;
 
-    document.getElementById("lang").addEventListener("click", () => { L = rtl ? "en" : "ar"; try { localStorage.setItem("sana3-site-lang", L); } catch (e) {} render(); });
+    document.getElementById("lang").addEventListener("click", () => {
+      L = rtl ? "en" : "ar";
+      try { localStorage.setItem("sana3-site-lang", L); } catch (e) {}
+      // The visitor's own choice now wins: drop a language asked for in the address, so a reload keeps the choice.
+      try { const u = new URL(location.href); if (u.searchParams.has("lang")) { u.searchParams.delete("lang"); history.replaceState(null, "", u); } } catch (e) {}
+      render();
+    });
     for (const b of document.querySelectorAll(".rung")) b.addEventListener("click", () => {
       rung = +b.dataset.r; for (const o of document.querySelectorAll(".rung")) o.setAttribute("aria-pressed", String(o === b));
       document.getElementById("caps").innerHTML = caps(T[L]);
